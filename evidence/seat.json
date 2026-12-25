@@ -1,0 +1,81 @@
+{
+  "environment": "Local EthereumJS VM, simulated timestamps, no BSC deployment",
+  "compiler": "0.9.0+commit.e1c1dafd.Emscripten.clang",
+  "sourceId": "0x8b22ca6df71bf2c8f4bbd680b791fe74642c754d4083c949829acfc2476c877e",
+  "generation": 2,
+  "owner": "B",
+  "count": 1,
+  "events": [
+    "Reserved 1",
+    "ScanCleared 1",
+    "Reserved 2",
+    "Issued 2"
+  ],
+  "calls": [
+    {
+      "method": "reserve",
+      "time": 100,
+      "ok": true
+    },
+    {
+      "method": "reserve",
+      "time": 100,
+      "ok": false
+    },
+    {
+      "method": "clearAfterScan",
+      "time": 250,
+      "ok": false
+    },
+    {
+      "method": "reserve",
+      "time": 251,
+      "ok": false
+    },
+    {
+      "method": "clearAfterScan",
+      "time": 252,
+      "ok": true
+    },
+    {
+      "method": "reserve",
+      "time": 253,
+      "ok": true
+    },
+    {
+      "method": "issue",
+      "time": 260,
+      "ok": false
+    },
+    {
+      "method": "issue",
+      "time": 340,
+      "ok": false
+    },
+    {
+      "method": "issue",
+      "time": 341,
+      "ok": false
+    },
+    {
+      "method": "issue",
+      "time": 342,
+      "ok": true
+    },
+    {
+      "method": "issue",
+      "time": 342,
+      "ok": false
+    },
+    {
+      "method": "reserve",
+      "time": 500,
+      "ok": false
+    },
+    {
+      "method": "seats",
+      "time": 500,
+      "ok": true
+    }
+  ]
+}

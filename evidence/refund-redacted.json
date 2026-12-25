@@ -1,0 +1,199 @@
+{
+  "observed": "2026-12-25T10:28:51.747Z",
+  "environment": "Synthetic payment inputs and local SQLite, recording provider",
+  "results": [
+    {
+      "sequence": "AABB",
+      "responses": [
+        "return",
+        "duplicate",
+        "admit",
+        "duplicate"
+      ],
+      "duplicates": 2,
+      "obligations": 1,
+      "admissions": 1,
+      "bOnly": true,
+      "dispatches": 1,
+      "extra": 0,
+      "state": "broadcast uncertain",
+      "check": {
+        "status": "verified",
+        "reason": "Supplied output matches the approved net amount and return reference"
+      },
+      "short": {
+        "status": "rejected",
+        "reason": "Wrong units"
+      },
+      "adapter": {
+        "source": "Noir Wallet SDK 2.2.1, recording provider",
+        "events": [
+          "zcash_sendTransaction"
+        ],
+        "networkBroadcasts": 0
+      },
+      "ms": 25.299
+    },
+    {
+      "sequence": "ABAB",
+      "responses": [
+        "return",
+        "admit",
+        "duplicate",
+        "duplicate"
+      ],
+      "duplicates": 2,
+      "obligations": 1,
+      "admissions": 1,
+      "bOnly": true,
+      "dispatches": 1,
+      "extra": 0,
+      "state": "broadcast uncertain",
+      "check": {
+        "status": "verified",
+        "reason": "Supplied output matches the approved net amount and return reference"
+      },
+      "short": {
+        "status": "rejected",
+        "reason": "Wrong units"
+      },
+      "adapter": {
+        "source": "Noir Wallet SDK 2.2.1, recording provider",
+        "events": [
+          "zcash_sendTransaction"
+        ],
+        "networkBroadcasts": 0
+      },
+      "ms": 6.086
+    },
+    {
+      "sequence": "ABBA",
+      "responses": [
+        "return",
+        "admit",
+        "duplicate",
+        "duplicate"
+      ],
+      "duplicates": 2,
+      "obligations": 1,
+      "admissions": 1,
+      "bOnly": true,
+      "dispatches": 1,
+      "extra": 0,
+      "state": "broadcast uncertain",
+      "check": {
+        "status": "verified",
+        "reason": "Supplied output matches the approved net amount and return reference"
+      },
+      "short": {
+        "status": "rejected",
+        "reason": "Wrong units"
+      },
+      "adapter": {
+        "source": "Noir Wallet SDK 2.2.1, recording provider",
+        "events": [
+          "zcash_sendTransaction"
+        ],
+        "networkBroadcasts": 0
+      },
+      "ms": 5.178
+    },
+    {
+      "sequence": "BAAB",
+      "responses": [
+        "admit",
+        "return",
+        "duplicate",
+        "duplicate"
+      ],
+      "duplicates": 2,
+      "obligations": 1,
+      "admissions": 1,
+      "bOnly": true,
+      "dispatches": 1,
+      "extra": 0,
+      "state": "broadcast uncertain",
+      "check": {
+        "status": "verified",
+        "reason": "Supplied output matches the approved net amount and return reference"
+      },
+      "short": {
+        "status": "rejected",
+        "reason": "Wrong units"
+      },
+      "adapter": {
+        "source": "Noir Wallet SDK 2.2.1, recording provider",
+        "events": [
+          "zcash_sendTransaction"
+        ],
+        "networkBroadcasts": 0
+      },
+      "ms": 5.077
+    },
+    {
+      "sequence": "BABA",
+      "responses": [
+        "admit",
+        "return",
+        "duplicate",
+        "duplicate"
+      ],
+      "duplicates": 2,
+      "obligations": 1,
+      "admissions": 1,
+      "bOnly": true,
+      "dispatches": 1,
+      "extra": 0,
+      "state": "broadcast uncertain",
+      "check": {
+        "status": "verified",
+        "reason": "Supplied output matches the approved net amount and return reference"
+      },
+      "short": {
+        "status": "rejected",
+        "reason": "Wrong units"
+      },
+      "adapter": {
+        "source": "Noir Wallet SDK 2.2.1, recording provider",
+        "events": [
+          "zcash_sendTransaction"
+        ],
+        "networkBroadcasts": 0
+      },
+      "ms": 4.445
+    },
+    {
+      "sequence": "BBAA",
+      "responses": [
+        "admit",
+        "duplicate",
+        "return",
+        "duplicate"
+      ],
+      "duplicates": 2,
+      "obligations": 1,
+      "admissions": 1,
+      "bOnly": true,
+      "dispatches": 1,
+      "extra": 0,
+      "state": "broadcast uncertain",
+      "check": {
+        "status": "verified",
+        "reason": "Supplied output matches the approved net amount and return reference"
+      },
+      "short": {
+        "status": "rejected",
+        "reason": "Wrong units"
+      },
+      "adapter": {
+        "source": "Noir Wallet SDK 2.2.1, recording provider",
+        "events": [
+          "zcash_sendTransaction"
+        ],
+        "networkBroadcasts": 0
+      },
+      "ms": 5.084
+    }
+  ],
+  "realReceipts": 0
+}

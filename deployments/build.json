@@ -1,0 +1,9 @@
+{
+  "node": "v25.9.0",
+  "sha256": "f07e977f7776b4f097113aa5913eebc2f0b63de59edca6d192067cebb85197b5",
+  "files": {
+    "dist/assets/index-BMT1xh5Q.css": "4c7203983c57c4593a0d15326e2394d5975915d14344f503d2ee534f2eca4c1c",
+    "dist/assets/index-zpHOp7Vb.js": "d9f61f906e4d9d356ea0798cfb46e6d966d5526037b1beb96eddb0b3e365edbc",
+    "dist/index.html": "6c8d2cad75eed3a0ecddfd0528bfbb6ff1fc48d1784bd0d2c555f7a9494dfcea"
+  }
+}

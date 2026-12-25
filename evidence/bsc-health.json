@@ -1,0 +1,19 @@
+{
+  "url": "https://bsc-testnet-dataseed.bnbchain.org",
+  "rows": [
+    {
+      "method": "eth_chainId",
+      "observed": "2026-12-25T10:30:49.920Z",
+      "ms": 199,
+      "ok": true,
+      "value": "0x61"
+    },
+    {
+      "method": "eth_blockNumber",
+      "observed": "2026-12-25T10:30:50.119Z",
+      "ms": 45,
+      "ok": true,
+      "value": "0x8f8bee0"
+    }
+  ]
+}
