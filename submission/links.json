@@ -1,1 +1,6 @@
-{"codebase":null,"app":null,"xPost":null,"video":null}
+{
+  "codebase": "https://github.com/openai-lover/last-seat",
+  "app": "https://last-seat-kyuminkim.vercel.app/",
+  "xPost": null,
+  "video": "https://last-seat-kyuminkim.vercel.app/pitch.mp4"
+}

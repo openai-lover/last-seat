@@ -1,3 +1,11 @@
+# BLOCKED · Demo published
+
+Latest verified public revision [c5d87ffb5b](https://github.com/openai-lover/last-seat/commit/c5d87ffb5b0579e0304b726a03dd3221cb6d754f) · [App](https://last-seat-kyuminkim.vercel.app/) · [Video](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+
+The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+
+## Earlier development notes
+
 # Last Seat
 
 BUILDING · 2026-12-25T10:21:02.447Z UTC. About 21 days to the stated deadline of 2027-01-15 23:59 UTC.

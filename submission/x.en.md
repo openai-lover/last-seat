@@ -1,0 +1,1 @@
+A paid after the last seat was taken. Can a refund be checked without moving B’s ticket? Last Seat runs a local Solidity contract and a synthetic shielded ZEC rehearsal. Watch one missing zatoshi change the result. https://last-seat-kyuminkim.vercel.app/

@@ -1,5 +1,7 @@
 # Last Seat
 
+[Interactive demo](https://last-seat-kyuminkim.vercel.app/) · [English pitch · silent](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/last-seat/blob/c5d87ffb5b0579e0304b726a03dd3221cb6d754f/src/adapter/noir.ts) · [Release checks](deployments/release.json)
+
 **One seat. One protected refund.** A paid after the final reservation expired. Can the merchant demonstrate the refund in A’s own wallet? This is a **synthetic ZEC rehearsal with real local Solidity execution**. No funds were broadcast. A live shielded payment and a BSC deployment are still missing.
 
 [Link status](submission/links.json) · [Noir SDK harness](src/adapter/noir.ts) · [Seat contract](contracts/Seat.sol) · [Restart evidence](evidence/restart-test.md)
@@ -33,3 +35,9 @@ The read-only verifier recompiles the contract, deploys to an ephemeral Ethereum
 - One-time dispute tokens are stored as hashes in the ledger. A real unresolved dispute would escalate to the organizer after 24 hours. No human review system is connected. Timings or amounts could still correlate both sides.
 
 Built by KYUMIN KIM with OpenAI Codex assistance. Original code, system fonts and geometry. No public redistribution license selected. Dependency rights remain with their maintainers.
+
+## Reproducibility
+
+[Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
+
+The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.

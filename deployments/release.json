@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "c5d87ffb5b0579e0304b726a03dd3221cb6d754f",
+  "repository": "https://github.com/openai-lover/last-seat",
+  "website": "https://last-seat-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:45:11.437000+00:00",
+  "deploymentId": "dpl_5GJg3mpa8NkfiwJLcWzcdf18Y9ny",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "last-seat",
+    "url": "https://last-seat-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:45:49.066Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'self'; connect-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'",
+        "title": "Last Seat | A shielded refund rehearsal",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Replay last seat Last seat available A’s reservation is about to expire. Buyer A Shielded ZEC receipt — Awaiting payment No output yet Check the refund Stage 12 Held for A 0 tickets issued Buyer B Admission ticket F12 Waiting One seat left Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "overflowAt": [],
+        "middle": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Pause A needs a shielded return The memo matches A’s approved return address. Buyer A Shielded ZEC receipt 0.01250000 ZEC overdue Return approved Check the refund Stage 12 Issued to B 1 ticket issued Buyer B Admission ticket F12 Admit one Generation 2 locked Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "final": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Replay One ticket. One matching output. A’s simulated wallet confirms the net amount. No extra dispatch. Buyer A Shielded ZEC receipt 0.01250000 ZEC matched · fixture 1 output · 0 retries Check the refund Stage 12 Issued to B 1 ticket issued Buyer B Admission ticket F12 Admit one Generation 2 locked Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "changed": true,
+        "evidence": "Close Buyer A’s output Each shielded order fixes an approved return address and a random reference before checkout. The merchant checks the encrypted memo against both. No viewing key is requested. Local comparison Result 1,250,000 zatoshi Match in fixture 1,249,999 zatoshi Rejected Broadcast without output Pending Live wallet receipt Unverified The buyer checks network, transaction, shielded pool, output index, return reference, address, net amount and ten confirmations. The merchant covers fees. After 24 hours, escalate a missing refund to the organizer with the order’s single-use claim. The organizer cannot force a payment.",
+        "evidenceOpened": true,
+        "fault": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Replay Refund still open One zatoshi short. B keeps the ticket. Buyer A Shielded ZEC receipt 0.01249999 Short by 1 zatoshi Review required Check the refund Stage 12 Issued to B 1 ticket issued Buyer B Admission ticket F12 Admit one Generation 2 locked Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:45:51.050Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": "default-src 'self'; connect-src 'self'; script-src 'self' 'wasm-unsafe-eval'; img-src 'self' data:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'",
+        "title": "Last Seat | A shielded refund rehearsal",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Replay last seat Last seat available A’s reservation is about to expire. Buyer A Shielded ZEC receipt — Awaiting payment No output yet Check the refund Stage 12 Held for A 0 tickets issued Buyer B Admission ticket F12 Waiting One seat left Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "overflowAt": [],
+        "middle": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Pause A needs a shielded return The memo matches A’s approved return address. Buyer A Shielded ZEC receipt 0.01250000 ZEC overdue Return approved Check the refund Stage 12 Issued to B 1 ticket issued Buyer B Admission ticket F12 Admit one Generation 2 locked Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "final": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Replay One ticket. One matching output. A’s simulated wallet confirms the net amount. No extra dispatch. Buyer A Shielded ZEC receipt 0.01250000 ZEC matched · fixture 1 output · 0 retries Check the refund Stage 12 Issued to B 1 ticket issued Buyer B Admission ticket F12 Admit one Generation 2 locked Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "changed": true,
+        "evidence": "Close Buyer A’s output Each shielded order fixes an approved return address and a random reference before checkout. The merchant checks the encrypted memo against both. No viewing key is requested. Local comparison Result 1,250,000 zatoshi Match in fixture 1,249,999 zatoshi Rejected Broadcast without output Pending Live wallet receipt Unverified The buyer checks network, transaction, shielded pool, output index, return reference, address, net amount and ten confirmations. The merchant covers fees. After 24 hours, escalate a missing refund to the organizer with the order’s single-use claim. The organizer cannot force a payment.",
+        "evidenceOpened": true,
+        "fault": "Last Seat Illustration · Synthetic ZEC payments One late payment. One seat. Can buyer A verify the refund in their own wallet? Replay Refund still open One zatoshi short. B keeps the ticket. Buyer A Shielded ZEC receipt 0.01249999 Short by 1 zatoshi Review required Check the refund Stage 12 Issued to B 1 ticket issued Buyer B Admission ticket F12 Admit one Generation 2 locked Check the seat Next step Restart Short by 1 zatoshi Inspect evidence Local contract test · No live transfers · The merchant must honor the refund.",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://last-seat-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:45:51.989Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 3715665,
+      "expectedDuration": 135,
+      "localSha256": "28b74421ea53285b5d85b0dd53361e37c7010f81871bc6de3fa2dc81a22bb6b3",
+      "remoteSha256": "28b74421ea53285b5d85b0dd53361e37c7010f81871bc6de3fa2dc81a22bb6b3",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 35,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}
