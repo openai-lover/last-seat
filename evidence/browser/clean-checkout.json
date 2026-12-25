@@ -1,0 +1,60 @@
+{
+  "slug": "last-seat",
+  "revision": "a00217d3dafdb1fab5d397fbd125ec0043235ffc",
+  "start": "2026-12-25T10:37:03.298Z",
+  "node": "v25.9.0",
+  "packageLock": "d1f24121c2def4a71e13dcd3dbd132720f53cb2f9354fbbe06a1b8ce6a3a8231",
+  "commands": [
+    {
+      "name": "npm ci --offline --ignore-scripts --no-fund --no-audit",
+      "ok": true,
+      "ms": 7557
+    },
+    {
+      "name": "npm run typecheck",
+      "ok": true,
+      "ms": 2698
+    },
+    {
+      "name": "npm run lint",
+      "ok": true,
+      "ms": 1387
+    },
+    {
+      "name": "npm test",
+      "ok": true,
+      "ms": 1766,
+      "results": [
+        "ℹ tests 11",
+        "ℹ pass 11",
+        "ℹ fail 0",
+        "ℹ skipped 0"
+      ]
+    },
+    {
+      "name": "npm run verify:case",
+      "ok": true,
+      "ms": 1512
+    },
+    {
+      "name": "npm run build",
+      "ok": true,
+      "ms": 3814
+    }
+  ],
+  "distChecks": [
+    {
+      "file": "dist/assets/index-BMT1xh5Q.css",
+      "same": true
+    },
+    {
+      "file": "dist/assets/index-zpHOp7Vb.js",
+      "same": true
+    },
+    {
+      "file": "dist/index.html",
+      "same": true
+    }
+  ],
+  "end": "2026-12-25T10:37:22.031Z"
+}

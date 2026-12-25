@@ -1,33 +1,204 @@
 {
-  "title":"Last Seat",
-  "duration":135,
-  "actions":[[0.4,"click","[data-run]"],[45,"click","[data-evidence]"],[63.1,"click","[data-close]"],[64,"click","[data-seat]"],[82.1,"click","[data-close]"],[83,"click","[data-all]"],[101.1,"click","[data-close]"],[102,"click","[data-fault]"],[114,"click","[data-fault]"],[120,"click","[data-evidence]"],[129,"click","[data-close]"]],
-  "captions":[
-    [0,4,"What if a payment arrives after the last seat is taken?"],
-    [4,8,"In this simulation, A pays after B reserves the seat."],
-    [8,13,"B paid on time and holds the only ticket for F twelve."],
-    [13,18,"A chose a shielded return address before paying for the seat."],
-    [18,23,"The merchant records a refund in this simulated payment flow."],
-    [23,27,"Can A verify the money arrived in their wallet?"],
-    [27,32,"We restart the merchant and reopen the stored refund record."],
-    [32,37,"A duplicate notice arrives, but no second dispatch occurs."],
-    [37,41,"A simulated wallet output matches the exact refund amount."],
-    [41,45,"We still need a real shielded payment to confirm delivery."],
-    [45,51,"A shielded payment can leave the merchant without a return address."],
-    [51,57,"An encrypted memo carries the approved address and an order reference."],
-    [57,64,"The merchant checks both against the original reservation before acting."],
-    [64,70,"Two sellers share one seat contract in this local execution."],
-    [70,76,"Only the current reservation can claim the last available ticket."],
-    [76,83,"The contract still relies on the merchant to report Zcash payments."],
-    [83,89,"We tested all six ways to repeat the two payment notices."],
-    [89,95,"A lost reply leaves the broadcast uncertain after a restart."],
-    [95,102,"The Noir Wallet SDK recorded local requests without broadcasting funds."],
-    [102,108,"Now reduce the simulated wallet output by just one zatoshi."],
-    [108,114,"A still has an open claim, while B keeps the ticket."],
-    [114,120,"Restore the full amount and the simulated output matches again."],
-    [120,125,"An unresolved refund can go to the organizer for review."],
-    [125,130,"The ticket contract cannot force a merchant to return funds."],
-    [130,135,"Replay the last seat and check the refund yourself."]
+  "title": "Last Seat",
+  "duration": 135,
+  "actions": [
+    [
+      0.4,
+      "click",
+      "[data-run]"
+    ],
+    [
+      45,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      63.1,
+      "click",
+      "[data-close]"
+    ],
+    [
+      64,
+      "click",
+      "[data-seat]"
+    ],
+    [
+      82.1,
+      "click",
+      "[data-close]"
+    ],
+    [
+      83,
+      "click",
+      "[data-all]"
+    ],
+    [
+      101.1,
+      "click",
+      "[data-close]"
+    ],
+    [
+      102,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      114,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      120,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      129,
+      "click",
+      "[data-close]"
+    ]
   ],
-  "thumb":40,"checks":[3,20,41,57,90,107,134],"viewport":[1440,720],"replayHz":2
+  "captions": [
+    [
+      0,
+      4,
+      "What if a payment arrives after the last seat is taken?"
+    ],
+    [
+      4,
+      8,
+      "In this simulation, A pays after B reserves the seat."
+    ],
+    [
+      8,
+      13,
+      "B paid on time and holds the only ticket for F twelve."
+    ],
+    [
+      13,
+      18,
+      "A chose a shielded return address before paying for the seat."
+    ],
+    [
+      18,
+      23,
+      "The merchant records a refund in this simulated payment flow."
+    ],
+    [
+      23,
+      27,
+      "Can A verify the money arrived in their wallet?"
+    ],
+    [
+      27,
+      32,
+      "We restart the merchant and reopen the stored refund record."
+    ],
+    [
+      32,
+      37,
+      "A duplicate notice arrives, but no second dispatch occurs."
+    ],
+    [
+      37,
+      41,
+      "A simulated wallet output matches the exact refund amount."
+    ],
+    [
+      41,
+      45,
+      "We still need a real shielded payment to confirm delivery."
+    ],
+    [
+      45,
+      51,
+      "A shielded payment can leave the merchant without a return address."
+    ],
+    [
+      51,
+      57,
+      "An encrypted memo carries the approved address and an order reference."
+    ],
+    [
+      57,
+      64,
+      "The merchant checks both against the original reservation before acting."
+    ],
+    [
+      64,
+      70,
+      "Two sellers share one seat contract in this local execution."
+    ],
+    [
+      70,
+      76,
+      "Only the current reservation can claim the last available ticket."
+    ],
+    [
+      76,
+      83,
+      "The contract still relies on the merchant to report Zcash payments."
+    ],
+    [
+      83,
+      89,
+      "We tested all six ways to repeat the two payment notices."
+    ],
+    [
+      89,
+      95,
+      "A lost reply leaves the broadcast uncertain after a restart."
+    ],
+    [
+      95,
+      102,
+      "The Noir Wallet SDK recorded local requests without broadcasting funds."
+    ],
+    [
+      102,
+      108,
+      "Now reduce the simulated wallet output by just one zatoshi."
+    ],
+    [
+      108,
+      114,
+      "A still has an open claim, while B keeps the ticket."
+    ],
+    [
+      114,
+      120,
+      "Restore the full amount and the simulated output matches again."
+    ],
+    [
+      120,
+      125,
+      "An unresolved refund can go to the organizer for review."
+    ],
+    [
+      125,
+      130,
+      "The ticket contract cannot force a merchant to return funds."
+    ],
+    [
+      130,
+      135,
+      "Replay the last seat and check the refund yourself."
+    ]
+  ],
+  "thumb": 40,
+  "checks": [
+    3,
+    20,
+    41,
+    57,
+    90,
+    107,
+    134
+  ],
+  "viewport": [
+    1440,
+    720
+  ],
+  "replayHz": 2,
+  "website": "last-seat-kyuminkim.vercel.app"
 }
