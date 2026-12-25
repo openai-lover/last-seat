@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.sqlite*
+*.private.*
+.env*
+!.env.example
+.DS_Store
+*.log
+coverage/
+media/*.mp4
+media/*.webm
+media/*.wav
