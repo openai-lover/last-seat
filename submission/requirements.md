@@ -4,7 +4,7 @@
 
 HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
 
-Two BSC testnet providers executed the seat logic as temporary calls. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+Two independent eth_call simulations on one BSC testnet provider executed the seat logic without persisting state. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
 
 [Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
 
