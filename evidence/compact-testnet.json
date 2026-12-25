@@ -1,0 +1,225 @@
+{
+  "scope": "Public Zcash Testnet compact block consistency and depth only. No wallet state, viewing key, payment, transaction id, proof of ownership or BSC linkage.",
+  "at": "2026-12-25T11:09:55.603Z",
+  "sources": [
+    {
+      "url": "https://testnet.lwd.zfnd.org",
+      "calls": [
+        {
+          "method": "GetLightdInfo",
+          "ok": true,
+          "ms": 86
+        },
+        {
+          "method": "GetLatestBlock",
+          "ok": true,
+          "ms": 84
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 822
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 856
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 783
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 722
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 1046
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 831
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 708
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 99
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 446
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 93
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 98
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 103
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 90
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 101
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 87
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 88
+        }
+      ],
+      "blocks": [
+        {
+          "height": 4774088,
+          "depth": 8840,
+          "hashInternal": "7b5bc2930fcb411b6d31d4e3c79db01687821ed88e7425eeeaa7e06485560000",
+          "prevHashInternal": "62ce9e5fdccf930e7b226dd78a3418a0e114ac78ee7d2e62950326d7a3380000",
+          "time": 1797975563,
+          "saplingCommitments": 411251,
+          "orchardCommitments": 252992,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4774089,
+          "depth": 8839,
+          "hashInternal": "a4a3ac53270584a3167b82579e04988b29023b01c55be3059210b8b4c8470000",
+          "prevHashInternal": "7b5bc2930fcb411b6d31d4e3c79db01687821ed88e7425eeeaa7e06485560000",
+          "time": 1797975596,
+          "saplingCommitments": 411251,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 2
+        }
+      ],
+      "chain": "test",
+      "tip": 4782927,
+      "checked": true
+    },
+    {
+      "url": "https://testnet.zec.rocks",
+      "calls": [
+        {
+          "method": "GetLightdInfo",
+          "ok": true,
+          "ms": 142
+        },
+        {
+          "method": "GetLatestBlock",
+          "ok": true,
+          "ms": 145
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 407
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 211
+        }
+      ],
+      "blocks": [
+        {
+          "height": 4774088,
+          "depth": 8840,
+          "hashInternal": "7b5bc2930fcb411b6d31d4e3c79db01687821ed88e7425eeeaa7e06485560000",
+          "prevHashInternal": "62ce9e5fdccf930e7b226dd78a3418a0e114ac78ee7d2e62950326d7a3380000",
+          "time": 1797975563,
+          "saplingCommitments": 411251,
+          "orchardCommitments": 252992,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4774089,
+          "depth": 8839,
+          "hashInternal": "a4a3ac53270584a3167b82579e04988b29023b01c55be3059210b8b4c8470000",
+          "prevHashInternal": "7b5bc2930fcb411b6d31d4e3c79db01687821ed88e7425eeeaa7e06485560000",
+          "time": 1797975596,
+          "saplingCommitments": 411251,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 2
+        }
+      ],
+      "chain": "test",
+      "tip": 4782927,
+      "checked": true
+    }
+  ],
+  "walletScans": 0,
+  "confirmedReceipts": 0,
+  "selection": "Deliberate sample of public Orchard tree growth. No account or transaction filter. No payment attribution.",
+  "twoSourcesAgree": true,
+  "finishedAt": "2026-12-25T11:10:04.572Z"
+}

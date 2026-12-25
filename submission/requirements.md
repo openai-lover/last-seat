@@ -1,3 +1,15 @@
+# Account check · BLOCKED
+
+2026-12-25 UTC · [Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420712273662220) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Two BSC testnet providers executed the seat logic as temporary calls. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+
+[Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
+
+## Earlier event and technical review
+
 # Public event checks
 
 Read on 2026-12-25 at 10:20 UTC. This record covers published rules only. Account status, dashboard notices, required form fields beyond public instructions and any actual receipts require separate confirmation.
@@ -18,4 +30,4 @@ BSC deployment and native shielded payment demonstration remain unverified. No c
 
 [Source](https://github.com/openai-lover/last-seat) · [Demo](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
 
-Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. See the dated submission record above for the current status.

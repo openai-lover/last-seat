@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# BLOCKED · Last Seat
 
-Latest verified public revision [c5d87ffb5b](https://github.com/openai-lover/last-seat/commit/c5d87ffb5b0579e0304b726a03dd3221cb6d754f) · [App](https://last-seat-kyuminkim.vercel.app/) · [Video](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · Shielded Labs × NoirWallet · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420712273662220) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Two BSC testnet providers executed the seat logic as temporary calls. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 # Last Seat
 

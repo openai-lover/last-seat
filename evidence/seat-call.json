@@ -1,0 +1,73 @@
+{
+  "scope": "Ephemeral constructor simulation at a public BSC 97 block. Synthetic seat data. Zero contracts persisted, zero ZEC transactions.",
+  "at": "2026-12-25T11:08:44.281Z",
+  "compiler": "0.9.0+commit.e1c1dafd.Emscripten.clang",
+  "url": "https://bsc-testnet-dataseed.bnbchain.org",
+  "sourceId": "0x8b22ca6df71bf2c8f4bbd680b791fe74642c754d4083c949829acfc2476c877e",
+  "callDataHash": "0x7994f8e3990c010d6380b7024a182d3820115d9a175121ab5aa09051fcb97702",
+  "rpc": [
+    {
+      "method": "eth_chainId",
+      "at": "2026-12-25T11:08:44.284Z",
+      "ok": true,
+      "ms": 196
+    },
+    {
+      "method": "eth_blockNumber",
+      "at": "2026-12-25T11:08:44.480Z",
+      "ok": true,
+      "ms": 43
+    },
+    {
+      "method": "eth_getBlockByNumber",
+      "at": "2026-12-25T11:08:44.522Z",
+      "ok": true,
+      "ms": 42
+    },
+    {
+      "method": "eth_call",
+      "at": "2026-12-25T11:08:44.564Z",
+      "ok": true,
+      "ms": 55
+    },
+    {
+      "method": "eth_call",
+      "at": "2026-12-25T11:08:44.622Z",
+      "ok": true,
+      "ms": 42
+    },
+    {
+      "method": "eth_getBlockByNumber",
+      "at": "2026-12-25T11:08:44.664Z",
+      "ok": true,
+      "ms": 42
+    }
+  ],
+  "attempts": [
+    {
+      "chainId": 97,
+      "height": "0x8f8d27e",
+      "generation": 1,
+      "ownerB": true,
+      "issued": true,
+      "invalidCallsRejected": 6,
+      "returnData": "0x00000000000000000000000000000000000000000000000000000000000000610000000000000000000000000000000000000000000000000000000008f8d27e0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000006"
+    },
+    {
+      "chainId": 97,
+      "height": "0x8f8d27e",
+      "generation": 1,
+      "ownerB": true,
+      "issued": true,
+      "invalidCallsRejected": 6,
+      "returnData": "0x00000000000000000000000000000000000000000000000000000000000000610000000000000000000000000000000000000000000000000000000008f8d27e0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000006"
+    }
+  ],
+  "payments": 0,
+  "block": {
+    "height": "0x8f8d27e",
+    "hash": "0xa5caa30436718be070c50fecee3d6ee1cb779b3f7a35b142b011ff364d6f0f1f",
+    "timestamp": 1798196912
+  },
+  "unchangedBlockHash": true
+}

@@ -1,0 +1,36 @@
+{
+  "sdk": "2.2.1",
+  "at": "2026-12-25T11:10:47.655Z",
+  "scope": "Local official SDK getMaxTransfer against a non-network recording provider. Test-only amounts and encoding vectors. No funds or wallet.",
+  "sdkRequests": 6,
+  "controls": [
+    {
+      "syntheticMax": "0.01250000",
+      "status": "capacity only"
+    },
+    {
+      "syntheticMax": "0.01249999",
+      "status": "short"
+    },
+    {
+      "syntheticMax": "0.012500001",
+      "status": "unknown"
+    },
+    {
+      "syntheticMax": "1e-2",
+      "status": "unknown"
+    },
+    {
+      "syntheticMax": "-1",
+      "status": "unknown"
+    },
+    {
+      "syntheticMax": null,
+      "status": "unknown"
+    }
+  ],
+  "walletConnections": 0,
+  "broadcasts": 0,
+  "bonsaiMemo": "rejected before provider",
+  "applicationBoundary": "512 UTF-8 bytes accepted, 513 rejected"
+}

@@ -1,5 +1,29 @@
 # Last Seat
 
+## HackQuest entry fields
+
+BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+
+Project — Last Seat
+
+Prize track — Shielded Labs × NoirWallet
+
+Codebase URL — https://github.com/openai-lover/last-seat
+
+App website URL — https://last-seat-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136420712273662220
+
+Video pitch URL — https://last-seat-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — Shielded Labs × NoirWallet
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Two BSC testnet providers executed the seat logic as temporary calls. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+
+## Supporting project description
+
 Shielded Labs × NoirWallet — Bringing ZEC to BNB Chain · KYUMIN KIM · solo
 
 One seat. One protected refund.
@@ -12,4 +36,4 @@ Replay the expiration, inspect the seat event, then reduce the expected refund b
 
 [Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/last-seat) · [Verification](https://github.com/openai-lover/last-seat/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
+OpenAI tools assisted with implementation and media.
