@@ -1,8 +1,8 @@
-# Account check · BLOCKED
+# Account check · SUBMITTED
 
 2026-12-25 UTC · [Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420712273662220) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
 Two independent eth_call simulations on one BSC testnet provider executed the seat logic without persisting state. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
 

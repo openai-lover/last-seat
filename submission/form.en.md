@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
 
 Project — Last Seat
 
@@ -18,9 +18,19 @@ Video pitch URL — https://last-seat-kyuminkim.vercel.app/pitch.mp4
 
 Custom Track — Shielded Labs × NoirWallet
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
 Two independent eth_call simulations on one BSC testnet provider executed the seat logic without persisting state. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+
+## Saved project profile
+
+The last seat belongs to B. Can the late buyer get a shielded refund without moving the ticket? Change one zatoshi to test the refund check.
+
+Last Seat separates ticket ownership from refund evidence. Replay an expired reservation and late payment. The contract issues one ticket to B. Remove one zatoshi from the simulated amount received by A and the claim reopens, even if the merchant recorded a refund. A real wallet would still have to scan the output.
+
+Two temporary BSC testnet calls each issued one synthetic seat and rejected six conflicting calls. Two Zcash testnet sources agreed on historical blocks unrelated to this purchase. The Noir Wallet SDK ran with a simulated provider. No real ZEC payment, refund or public contract deployment occurred.
+
+KYUMIN KIM is the solo builder of Last Seat. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
 
 ## Supporting project description
 
@@ -30,7 +40,7 @@ One seat. One protected refund.
 
 A late buyer needs a refund without taking another buyer’s seat. A locally executed Solidity contract issues a ticket only to the current generation. A merchant ledger survives duplicate notices. A separate buyer-side check compares the synthetic shielded output to the net amount and return reference. The Noir Wallet SDK uses a recording provider. Real shielded receipt, BSC deployment and wallet scanner integration are pending.
 
-Replay the expiration, inspect the seat event, then reduce the expected refund by one zatoshi. The claim stays open. The merchant must act honestly. OpenAI Codex assisted development, testing and presentation. No redistribution license selected. Final form order and limits require account verification.
+Replay the expiration, inspect the seat event, then reduce the expected refund by one zatoshi. The claim stays open. The merchant must act honestly. OpenAI Codex assisted development, testing and presentation. No redistribution license selected.
 
 ## Review links
 
