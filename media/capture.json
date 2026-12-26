@@ -1,77 +1,607 @@
 {
   "version": "159.0.8154.113",
+  "recordedAt": "2026-12-26T12:09:22.396Z",
+  "url": "https://last-seat-kyuminkim.vercel.app/",
+  "indexHash": "43a12c59b8081efa027d65e6adbfa51df880a0aa6fb8ea2e96a8dcc1a390b24b",
   "viewport": [
     1440,
     720
   ],
   "duration": 135,
-  "sourceFrames": 274,
+  "sourceFrames": 46,
+  "mode": "Signed-out Chrome on the deployed app. Real button clicks, including manual replay steps. Editorial holds, close-ups and labels. No new wallet or chain actions.",
   "verification": {
-    "start": 94.75,
-    "end": 114,
-    "measuredClickMs": 126,
-    "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
-    "second": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · One zatoshi short · Rejected",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "at": 13,
+    "target": "[data-testnets]",
+    "measuredClickMs": 119,
+    "text": "Saved records checked · One issue event",
+    "expected": "measured",
+    "scope": "Real-clock browser click to saved panel. Screen time is editorial. No network settlement latency measured.",
+    "observations": [
+      {
+        "at": 13,
+        "target": "[data-testnets]",
+        "measuredClickMs": 119,
+        "text": "Saved records checked · One issue event",
+        "expected": "measured"
+      },
+      {
+        "at": 37,
+        "target": "[data-testnets]",
+        "measuredClickMs": 113,
+        "text": "Saved records checked · One issue event",
+        "expected": "measured"
+      },
+      {
+        "at": 70,
+        "target": "[data-remove-issue]",
+        "measuredClickMs": 68,
+        "text": "Test copy rejected · No issue event",
+        "expected": "rejected"
+      },
+      {
+        "at": 76,
+        "target": "[data-remove-issue]",
+        "measuredClickMs": 60,
+        "text": "Saved records checked · One issue event",
+        "expected": "measured"
+      },
+      {
+        "at": 102,
+        "target": "[data-verify-now]",
+        "measuredClickMs": 265,
+        "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
+        "expected": "Exact amount matched"
+      },
+      {
+        "at": 108.6,
+        "target": "[data-verify-now]",
+        "measuredClickMs": 158,
+        "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · One zatoshi short · Rejected",
+        "expected": "One zatoshi short"
+      },
+      {
+        "at": 114.6,
+        "target": "[data-verify-now]",
+        "measuredClickMs": 123,
+        "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
+        "expected": "Exact amount matched"
+      },
+      {
+        "at": 120,
+        "target": "[data-testnets]",
+        "measuredClickMs": 130,
+        "text": "Saved records checked · One issue event",
+        "expected": "measured"
+      }
+    ]
   },
-  "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
-  "replayHz": 2,
+  "evidence": {
+    "chain": 97,
+    "issued": 1,
+    "elapsedBetweenBlocks": 128,
+    "scanPool": "ironwood",
+    "nine": "pending",
+    "ten": "matched",
+    "oneUnitShort": "rejected"
+  },
   "actions": [
     {
-      "at": 0.4,
+      "at": 0,
+      "op": "hover",
+      "target": "[data-next]"
+    },
+    {
+      "at": 0.27,
       "op": "click",
-      "completed": 0.4
+      "target": "[data-next]"
+    },
+    {
+      "at": 3.2,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 5.9,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 8.1,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 12.5,
+      "op": "hover",
+      "target": "[data-testnets]"
+    },
+    {
+      "at": 13,
+      "op": "click",
+      "target": "[data-testnets]"
+    },
+    {
+      "at": 14.1,
+      "op": "focus",
+      "target": "both"
+    },
+    {
+      "at": 18,
+      "op": "focus",
+      "target": "scenario"
+    },
+    {
+      "at": 23,
+      "op": "focus",
+      "target": "transfer"
+    },
+    {
+      "at": 26.5,
+      "op": "click",
+      "target": "[data-close]"
+    },
+    {
+      "at": 26.6,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 26.8,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 27,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 32,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 36.4,
+      "op": "click",
+      "target": "[data-next]"
+    },
+    {
+      "at": 36.6,
+      "op": "hover",
+      "target": "[data-testnets]"
+    },
+    {
+      "at": 37,
+      "op": "click",
+      "target": "[data-testnets]"
+    },
+    {
+      "at": 38.6,
+      "op": "focus",
+      "target": "buyer"
+    },
+    {
+      "at": 41,
+      "op": "focus",
+      "target": "output"
     },
     {
       "at": 45,
-      "op": "click",
-      "completed": 45
+      "op": "focus",
+      "target": "commitment"
     },
     {
-      "at": 63.1,
-      "op": "click",
-      "completed": 63.1
+      "at": 51,
+      "op": "focus",
+      "target": "memo"
+    },
+    {
+      "at": 57,
+      "op": "focus",
+      "target": "private"
     },
     {
       "at": 64,
-      "op": "click",
-      "completed": 64
+      "op": "focus",
+      "target": "issue"
     },
     {
-      "at": 82.1,
+      "at": 69.4,
+      "op": "hover",
+      "target": "[data-remove-issue]"
+    },
+    {
+      "at": 70,
       "op": "click",
-      "completed": 82.1
+      "target": "[data-remove-issue]"
+    },
+    {
+      "at": 75.5,
+      "op": "hover",
+      "target": "[data-remove-issue]"
+    },
+    {
+      "at": 76,
+      "op": "click",
+      "target": "[data-remove-issue]"
     },
     {
       "at": 83,
-      "op": "click",
-      "completed": 83
+      "op": "focus",
+      "target": "obligation"
     },
     {
-      "at": 101.1,
+      "at": 89,
+      "op": "focus",
+      "target": "nine"
+    },
+    {
+      "at": 95,
+      "op": "focus",
+      "target": "ten"
+    },
+    {
+      "at": 101.3,
       "op": "click",
-      "completed": 101.1
+      "target": "[data-close]"
+    },
+    {
+      "at": 101.6,
+      "op": "hover",
+      "target": "[data-verify-now]"
     },
     {
       "at": 102,
       "op": "click",
-      "completed": 102
+      "target": "[data-verify-now]"
+    },
+    {
+      "at": 107.45,
+      "op": "hover",
+      "target": "[data-fault]"
+    },
+    {
+      "at": 108,
+      "op": "click",
+      "target": "[data-fault]"
+    },
+    {
+      "at": 108.6,
+      "op": "click",
+      "target": "[data-verify-now]"
+    },
+    {
+      "at": 113.5,
+      "op": "hover",
+      "target": "[data-fault]"
     },
     {
       "at": 114,
       "op": "click",
-      "completed": 114
+      "target": "[data-fault]"
+    },
+    {
+      "at": 114.6,
+      "op": "click",
+      "target": "[data-verify-now]"
+    },
+    {
+      "at": 119.3,
+      "op": "hover",
+      "target": "[data-testnets]"
     },
     {
       "at": 120,
       "op": "click",
-      "completed": 120
+      "target": "[data-testnets]"
+    },
+    {
+      "at": 125,
+      "op": "focus",
+      "target": "limit"
+    },
+    {
+      "at": 128.6,
+      "op": "click",
+      "target": "[data-close]"
+    },
+    {
+      "at": 128.8,
+      "op": "click",
+      "target": "[data-restart]"
     },
     {
       "at": 129,
-      "op": "click",
-      "completed": 129
+      "op": "hover",
+      "target": "[data-testnets]"
     }
   ],
-  "scriptErrors": []
+  "frames": [
+    {
+      "at": 0,
+      "file": "0.jpg",
+      "key": "application",
+      "sha256": "6e46d1a7bbcad6920a40f008591b27e47cd13bb53d61f4b866d9d6730bb607fe"
+    },
+    {
+      "at": 0.27,
+      "file": "8.jpg",
+      "key": "application",
+      "sha256": "bb165a4f7718ea170c1d15c0a24e712d1fabfb91b9a26dbe2f5750bc3e61656a"
+    },
+    {
+      "at": 3.2,
+      "file": "96.jpg",
+      "key": "application",
+      "sha256": "9e30523a28f354fdd6411128ccd027cb4315358ff8c3de687a5df3c5d1aa5609"
+    },
+    {
+      "at": 5.9,
+      "file": "177.jpg",
+      "key": "application",
+      "sha256": "1d594c164d9407aa4e7fb253f36c23c00543541a8b99b0d0e91d3570e8747ff3"
+    },
+    {
+      "at": 8.1,
+      "file": "243.jpg",
+      "key": "application",
+      "sha256": "a6ee504d4d5b5974d310145712c1e6118681709969dcef0619a18725558634b8"
+    },
+    {
+      "at": 12.5,
+      "file": "375.jpg",
+      "key": "application",
+      "sha256": "2b4161cb1c6d7a282ab3b2c70d04375a40c2282cf786f72ffb9c3501f3a4d14c"
+    },
+    {
+      "at": 13,
+      "file": "390.jpg",
+      "key": "application",
+      "sha256": "09bebb6e4cf6f264bc9c3b5bc3cf2cdb0bb1bee06d4b4ac24584b96b2481bcaf"
+    },
+    {
+      "at": 14.1,
+      "file": "423.jpg",
+      "key": "both",
+      "sha256": "5de8ab8f6fa2e88b7d01e209691b4b55cd965466638f17dcff8ee02f85d2f7aa"
+    },
+    {
+      "at": 18,
+      "file": "540.jpg",
+      "key": "scenario",
+      "sha256": "48e58f7bcd34d39d5dd50095b6922f6ceda194e406b91e13cd6074e7f893888c"
+    },
+    {
+      "at": 23,
+      "file": "690.jpg",
+      "key": "transfer",
+      "sha256": "0b1f98894387678fe91281fef6842fdfc60e8b756a5aacd9dc9dd39c2ca387f1"
+    },
+    {
+      "at": 26.5,
+      "file": "795.jpg",
+      "key": "application",
+      "sha256": "bf5a815ef88b167a71c38a60dc21f896e6d913df24c88444725fcf192e3517fb"
+    },
+    {
+      "at": 26.6,
+      "file": "798.jpg",
+      "key": "application",
+      "sha256": "4188fdde3d3c0201acade7651d2523cc17223cae9a9c19a7ea405e84179784bf"
+    },
+    {
+      "at": 26.8,
+      "file": "804.jpg",
+      "key": "application",
+      "sha256": "1763fda661bb6d82966d19853b98f339057fa1e4e5ce82dbe2ae303467892610"
+    },
+    {
+      "at": 27,
+      "file": "810.jpg",
+      "key": "application",
+      "sha256": "6fa92973d6026fb5c2973ca57fe334632da972947d7ee989a3740ff5c38b7592"
+    },
+    {
+      "at": 32,
+      "file": "960.jpg",
+      "key": "application",
+      "sha256": "c47590ebf631a98a3c130fbd4d8c64aca606383f27598a036add9cd5d3339629"
+    },
+    {
+      "at": 36.4,
+      "file": "1092.jpg",
+      "key": "application",
+      "sha256": "5ad8344642e569bb1e50c7e15f5e8f73c6df26da4704089ec25c83f76dc43ad2"
+    },
+    {
+      "at": 36.6,
+      "file": "1098.jpg",
+      "key": "application",
+      "sha256": "84fcf1425db061fc8da54a1c11e9af3108deb252939311b44d0ce062ecbbd8d5"
+    },
+    {
+      "at": 37,
+      "file": "1110.jpg",
+      "key": "application",
+      "sha256": "8d1e450693ffbd97a2ee5abf6d7240c04e2af2eb7c61d475f9680c2525f912f6"
+    },
+    {
+      "at": 38.6,
+      "file": "1158.jpg",
+      "key": "buyer",
+      "sha256": "18bc096aa22178a39e222a1ef611e81a1efa281c3e13d3383d1974ebdfb52c9e"
+    },
+    {
+      "at": 41,
+      "file": "1230.jpg",
+      "key": "output",
+      "sha256": "3ea426c7dda5429fb67f1a73108f2aee300659fabaea4e1c26964ffc6e8a8a0c"
+    },
+    {
+      "at": 45,
+      "file": "1350.jpg",
+      "key": "commitment",
+      "sha256": "35123ef32d0201207d0fa549d0a7cd13e86302ac25a7a739f69dc02cc77495b7"
+    },
+    {
+      "at": 51,
+      "file": "1530.jpg",
+      "key": "memo",
+      "sha256": "25266f1873cb6e3b560cfebfdeddd19f76da2b9020b0d78e4902fa8617140189"
+    },
+    {
+      "at": 57,
+      "file": "1710.jpg",
+      "key": "private",
+      "sha256": "02ee1ae123a144523745347382172c1e0a3076836d3ea9080eade714d1d9d049"
+    },
+    {
+      "at": 64,
+      "file": "1920.jpg",
+      "key": "issue",
+      "sha256": "5abd6d95998730ccbd18af10aabd5c6349a4ff1a49a7510301dfce928ec7da03"
+    },
+    {
+      "at": 69.4,
+      "file": "2082.jpg",
+      "key": "application",
+      "sha256": "6c7959da308c2905ceb90c18348d3cd6d7b9bbe14957c580f91922eead208bfb"
+    },
+    {
+      "at": 70,
+      "file": "2100.jpg",
+      "key": "reject",
+      "sha256": "cf6e4f0f81e998a791bc821b060ed7005abe19de22e75dba9858dbe86899dfa3"
+    },
+    {
+      "at": 75.5,
+      "file": "2265.jpg",
+      "key": "application",
+      "sha256": "4071fb74e7b8fd3f67b796e8e41ede4559abe701895f2cf989d1d448fc2af2ca"
+    },
+    {
+      "at": 76,
+      "file": "2280.jpg",
+      "key": "restore",
+      "sha256": "50ee76cc9996302c47dbb70160cd0d3edf6d017c27a8c39d12eac44c1c91716e"
+    },
+    {
+      "at": 83,
+      "file": "2490.jpg",
+      "key": "obligation",
+      "sha256": "2592cbbf5a7f17180578f25d516c9b889747685a295c14626eeaa6dbe097fb50"
+    },
+    {
+      "at": 89,
+      "file": "2670.jpg",
+      "key": "nine",
+      "sha256": "b283288bb5fd98d52042c70fe1d37d310f7c372c5c0910f673a45dc98f7edaac"
+    },
+    {
+      "at": 95,
+      "file": "2850.jpg",
+      "key": "ten",
+      "sha256": "1bf38d65b1a8a85007f9fbbc7869a74c4f7076f2eda6abca6acc212462854db6"
+    },
+    {
+      "at": 101.3,
+      "file": "3039.jpg",
+      "key": "application",
+      "sha256": "5ad8344642e569bb1e50c7e15f5e8f73c6df26da4704089ec25c83f76dc43ad2"
+    },
+    {
+      "at": 101.6,
+      "file": "3048.jpg",
+      "key": "application",
+      "sha256": "4ffb1a228b67169680eec4694371628212aee3276ff4d71430399462c3d6a5e4"
+    },
+    {
+      "at": 102,
+      "file": "3060.jpg",
+      "key": "application",
+      "sha256": "e8fbb5924ec20a526815af2792318a7d31989305eae8c4c4e95e9e0062c84308"
+    },
+    {
+      "at": 107.45,
+      "file": "3224.jpg",
+      "key": "application",
+      "sha256": "728867748dae635ca8ff2fd12aec7705884c6c0e0b49249e54905f641eab4a44"
+    },
+    {
+      "at": 108,
+      "file": "3240.jpg",
+      "key": "application",
+      "sha256": "04703070353b957ec8102d18f17da10a946c1484eff04d483c6e63ba3a5b2147"
+    },
+    {
+      "at": 108.6,
+      "file": "3258.jpg",
+      "key": "application",
+      "sha256": "c44c13f0ef7ed9f4e0a80013d49fd4a6c3e7adfe5f892483822a9816c620b468"
+    },
+    {
+      "at": 113.5,
+      "file": "3405.jpg",
+      "key": "application",
+      "sha256": "ef85b35b26dbece8fe482b5fbd321f1d13f85b7da960db117bb494c45384f1ca"
+    },
+    {
+      "at": 114,
+      "file": "3420.jpg",
+      "key": "application",
+      "sha256": "f38752c324ec96c85b16236915b7e14a69dad504aedaff979ca8f5d7eccb0bb5"
+    },
+    {
+      "at": 114.6,
+      "file": "3438.jpg",
+      "key": "application",
+      "sha256": "e8fbb5924ec20a526815af2792318a7d31989305eae8c4c4e95e9e0062c84308"
+    },
+    {
+      "at": 119.3,
+      "file": "3579.jpg",
+      "key": "application",
+      "sha256": "672006c7b1767502b500ce2e7f9ca5221055f26e1dd1d2f69b0b5f86dda9410e"
+    },
+    {
+      "at": 120,
+      "file": "3600.jpg",
+      "key": "operator",
+      "sha256": "5c78fe5a14b9c23d5bbd2c402bef77819dcaf8295d2e58984355dba518b99f5e"
+    },
+    {
+      "at": 125,
+      "file": "3750.jpg",
+      "key": "limit",
+      "sha256": "b87e7039156717c7f9c147fe7c022fc6c43ca261975c8783462a05c1281e94d4"
+    },
+    {
+      "at": 128.6,
+      "file": "3858.jpg",
+      "key": "application",
+      "sha256": "6219f5c065518d483af7d73c26455dea5675a08c070bee18e6084a93743a7ceb"
+    },
+    {
+      "at": 128.8,
+      "file": "3864.jpg",
+      "key": "application",
+      "sha256": "74e33642c036cc15a3282516bec6ca177347db05ed2dcb0c2d524ade760e0874"
+    },
+    {
+      "at": 129,
+      "file": "3870.jpg",
+      "key": "application",
+      "sha256": "2b96084c65988adb7e37fe0461241855d66a96fcef7e1203715fbe21eae0d51a"
+    }
+  ],
+  "scriptErrors": [],
+  "requestedPaths": [
+    "/",
+    "/assets/index-CheOvZlE.js",
+    "/assets/index-2Vol1cxu.css",
+    "/assets/trace-RljWtkbh.js",
+    "/assets/trial-BuWZY4rr.js",
+    "/assets/zaddr_wasm_parser_bg-RumJmPnq.wasm"
+  ]
 }

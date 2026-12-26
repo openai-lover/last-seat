@@ -21,6 +21,19 @@ export const stamp=(seconds,decimals=3)=>{
 export function split(text) {
   const words=text.trim().replace(/\s+/g,' ').split(' '), compact = words.join(' ')
   if (compact.length<=42) return [compact]
+  const phrases=[
+    'You paid too late,','How can you tell','In this rehearsal,',
+    'The late payment and the merchant’s scan','The shielded refund',
+    'Back in the simulation,','A second notice finds the same record,',
+    'Now look at','One private output matched','The order has a public commitment',
+    'The sending wallet put','The buyer’s wallet checked it',
+    'The seat contract issued one ticket','At ten, the wallet matched the memo,',
+    'This separate Noir Wallet simulation','Subtract one zatoshi,',
+    'Restoring the full amount','One operator controlled both wallets',
+    'Choose Check both testnets'
+  ]
+  const lead=phrases.find(p=>compact.startsWith(p+' '))
+  if(lead&&compact.length-lead.length-1<=42)return [lead,compact.slice(lead.length+1)]
   let best = [compact], score = Infinity
   for(let i=1;i<words.length;i++){
     const a=words.slice(0,i).join(' '), b=words.slice(i).join(' ')

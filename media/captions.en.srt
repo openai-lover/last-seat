@@ -1,124 +1,124 @@
 1
-00:00:00,160 --> 00:00:03,740
-What if a payment arrives
-after the last seat is taken?
+00:00:00,160 --> 00:00:03,760
+You paid too late,
+and someone else got the last seat.
 
 2
-00:00:04,160 --> 00:00:07,740
-In this simulation, A pays
-after B reserves the seat.
+00:00:04,160 --> 00:00:07,760
+How can you tell
+if your refund actually arrived?
 
 3
-00:00:08,160 --> 00:00:12,740
-B paid on time and holds the
-only ticket for F twelve.
+00:00:08,160 --> 00:00:12,760
+In this rehearsal,
+buyer B gets the only ticket.
 
 4
-00:00:13,160 --> 00:00:17,740
-A chose a shielded return address
-before paying for the seat.
+00:00:13,160 --> 00:00:17,760
+Let’s check what happened
+on two public test networks.
 
 5
-00:00:18,160 --> 00:00:22,740
-The merchant records a refund
-in this simulated payment flow.
+00:00:18,160 --> 00:00:22,760
+The late payment and the merchant’s scan
+were simulated.
 
 6
-00:00:23,160 --> 00:00:26,740
-Can A verify the money
-arrived in their wallet?
+00:00:23,160 --> 00:00:26,760
+The shielded refund
+on the Zcash test network was real.
 
 7
-00:00:27,160 --> 00:00:31,740
-We restart the merchant and
-reopen the stored refund record.
+00:00:27,160 --> 00:00:31,760
+Back in the simulation,
+the merchant restarts during the refund.
 
 8
-00:00:32,160 --> 00:00:36,740
-A duplicate notice arrives,
-but no second dispatch occurs.
+00:00:32,160 --> 00:00:36,760
+A second notice finds the same record,
+so nothing goes out twice.
 
 9
-00:00:37,160 --> 00:00:40,740
-A simulated wallet output
-matches the exact refund amount.
+00:00:37,160 --> 00:00:40,760
+Now look at
+the receiving wallet’s test results.
 
 10
-00:00:41,160 --> 00:00:44,740
-We still need a real shielded
-payment to confirm delivery.
+00:00:41,160 --> 00:00:44,760
+One private output matched
+the order and the exact amount.
 
 11
-00:00:45,160 --> 00:00:50,740
-A shielded payment can leave the
-merchant without a return address.
+00:00:45,160 --> 00:00:50,760
+The order has a public commitment
+on BNB Smart Chain.
 
 12
-00:00:51,160 --> 00:00:56,740
-An encrypted memo carries the approved
-address and an order reference.
+00:00:51,160 --> 00:00:56,760
+The sending wallet put
+the same commitment in an encrypted memo.
 
 13
-00:00:57,160 --> 00:01:03,740
-The merchant checks both against the
-original reservation before acting.
+00:00:57,160 --> 00:01:03,760
+The buyer’s wallet checked it
+without showing the ticket site the note.
 
 14
-00:01:04,160 --> 00:01:09,740
-Two sellers share one seat
-contract in this local execution.
+00:01:04,160 --> 00:01:09,760
+The seat contract issued one ticket
+after 128 seconds.
 
 15
-00:01:10,160 --> 00:01:15,740
-Only the current reservation can
-claim the last available ticket.
+00:01:10,160 --> 00:01:15,760
+Remove that event from a copy,
+and the ticket check fails.
 
 16
-00:01:16,160 --> 00:01:22,740
-The contract still relies on the
-merchant to report Zcash payments.
+00:01:16,160 --> 00:01:22,760
+Restore it, and the two reservations
+lead to just one ticket again.
 
 17
-00:01:23,160 --> 00:01:28,740
-We tested all six ways to
-repeat the two payment notices.
+00:01:23,160 --> 00:01:28,760
+But a ticket contract can’t tell
+whether a private refund arrived.
 
 18
-00:01:29,160 --> 00:01:34,740
-A lost reply leaves the broadcast
-uncertain after a restart.
+00:01:29,160 --> 00:01:34,760
+Replaying nine confirmations
+left the wallet check pending.
 
 19
-00:01:35,120 --> 00:01:41,450
-Two servers agreed on ten linked
-blocks from the Zcash test network.
+00:01:35,160 --> 00:01:41,760
+At ten, the wallet matched the memo,
+the recipient and the amount.
 
 20
-00:01:41,720 --> 00:01:47,250
-Now reduce our simulated
-refund by one zatoshi.
+00:01:42,160 --> 00:01:47,760
+This separate Noir Wallet simulation
+uses a local provider.
 
 21
-00:01:47,520 --> 00:01:53,850
-The claim stays open. This test
-never sent money to a wallet.
+00:01:48,160 --> 00:01:53,760
+Subtract one zatoshi,
+and the simulated refund falls short.
 
 22
-00:01:54,160 --> 00:01:59,740
-Restore the full amount and the
-simulated output matches again.
+00:01:54,160 --> 00:01:59,760
+Restoring the full amount
+passes the check without sending funds.
 
 23
-00:02:00,160 --> 00:02:04,740
-An unresolved refund can go
-to the organizer for review.
+00:02:00,160 --> 00:02:04,760
+One operator controlled both wallets
+in the test transfer.
 
 24
-00:02:05,160 --> 00:02:09,740
-The ticket contract cannot force
-a merchant to return funds.
+00:02:05,160 --> 00:02:08,760
+The public report alone
+can’t prove repayment.
 
 25
-00:02:10,160 --> 00:02:14,740
-Replay the last seat and
-check the refund yourself.
+00:02:09,160 --> 00:02:14,760
+Choose Check both testnets
+and try removing the issue event.

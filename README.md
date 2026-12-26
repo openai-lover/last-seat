@@ -1,5 +1,7 @@
 # Last Seat
 
+[Try the demo](https://last-seat-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
+
 ## Two testnets, two different checks
 
 Select **Check both testnets** to inspect a saved BNB Smart Chain timeline and a redacted Zcash wallet report. Select **Remove issue event** to see a copy fail the check. Restoring that event leaves the original evidence unchanged. The browser reads no private receipt and contacts no wallet.
@@ -31,22 +33,9 @@ The separate Ironwood field comparison uses the buyer-side scan. The Noir SDK re
 
 The [redacted Rust scanner report](evidence/zcash-trial/evidence.json) covers one actual shielded testnet refund. A single test operator controlled both wallets. Two testnet data providers agreed on the checked blocks and trees. The buyer observed one matching output. The control wallet found zero. A nine-block prefix of the transaction history was rescanned and remained pending. Ten linked blocks satisfied the app's depth requirement. A separate altered copy one zatoshi short was rejected. The underlying transaction, addresses, memo and wallet material are deliberately withheld. [Reproduction with separate test wallets](evidence/zcash-trial/README.md).
 
-The English walkthrough below covers the prior simulated case. Use **Check both testnets** to see the newer evidence.
+## Rehearse the counterexample
 
-
-## Earlier Noir browser check
-
-Run Noir check compares two saved Zcash testnet sources across 10 linked blocks. Nine confirmations leave the sample pending. Break the chain or subtract one zatoshi to see the refund stay open. The Noir Wallet SDK uses a local provider. The ticket and refund are simulated. No shielded transfer or wallet scan was performed.
-
-## Judge walkthrough · 26 December 2026
-
-**Run Noir check** compares ten saved Zcash testnet blocks from two servers, parses a test receiver and checks an editable synthetic refund. Subtract one zatoshi to keep the refund open. The Noir Wallet SDK uses a local provider. Seats and reservation history vary in the tests. The BSC and Zcash reads are separate. No live ZEC transfer or wallet receipt.
-
-[Open the interactive check](https://last-seat-kyuminkim.vercel.app/) · [Watch the new pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
-
-[Interactive demo](https://last-seat-kyuminkim.vercel.app/) · [English pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/last-seat/blob/c5d87ffb5b0579e0304b726a03dd3221cb6d754f/src/adapter/noir.ts) · [Release checks](deployments/release.json)
-
-**One seat. One protected refund.** A paid after the final reservation expired. Can the merchant demonstrate the refund in A’s own wallet? This is a **synthetic ZEC rehearsal with real local Solidity execution**. No funds were broadcast. The separate testnet trial above adds a deployed seat and a shielded refund to this earlier simulation.
+The **Run Noir check** exercise is a separate local simulation. It compares ten saved testnet blocks from two providers and parses a test receiver. The Noir Wallet SDK uses a local provider. Change the synthetic amount by one zatoshi to keep the refund open.
 
 [Link status](submission/links.json) · [Noir SDK harness](src/adapter/noir.ts) · [Seat contract](contracts/Seat.sol) · [Restart evidence](evidence/restart-test.md)
 
@@ -89,7 +78,7 @@ Two public Zcash Testnet providers agreed on a historical block pair where the O
 ## What can be independently checked
 
 - Solidity 0.9.0, Paris target. The contract serializes two sellers by generation and requires explicit observer clearance after the 90-second grace period. Deadline and grace end are inclusive. One seller wins a serialized collision. The observer is trusted to report a complete scan and accurate payment timing. The contract cannot validate Zcash or enforce a refund.
-- The [official BSC endpoint](https://docs.bnbchain.org/bnb-smart-chain/developers/json_rpc/json-rpc-endpoint/) answered chain ID and height queries in the original check. Run `node scripts/read-chain.ts` for a new check. Supply a verified future testnet contract address as the sole argument to inspect the rehearsal seat key. No public contract is claimed.
+- The [official BSC endpoint](https://docs.bnbchain.org/bnb-smart-chain/developers/json_rpc/json-rpc-endpoint/) answered chain ID and height queries in the original check. Run `node scripts/read-chain.ts` for a new check. The public trial above uses a separate seat identifier. Use the two receipt hashes with the verifier in scripts/link.mjs to check that deployment.
 - [Noir Wallet 2.2.1](https://docs.zknoir.com/developers/provider-api/) constructs the shielded request against a recording provider. The protected wallet would require explicit connection, testnet selection, address review, signing approval and independent confirmation. Opening evidence detects provider presence without connecting. The trial always uses its own inert providers. Its documented SDK has no per-note reception API. We do not request an account viewing key.
 - The [WASM parser](https://www.npmjs.com/package/@elemental-zcash/zaddr_wasm_parser) wraps zcash_address. Encoding vectors referenced in fixtures/receivers.ts test the format. They cannot receive a demo payment. The rehearsal only permits unambiguous testnet shielded receivers. Address syntax does not prove control.
 - In a separately synchronized test wallet use [WalletRead](https://zcash.github.io/librustzcash/rustdoc/latest/zcash_client_backend/data_api/trait.WalletRead.html) and [NoteId](https://docs.rs/zcash_client_backend/latest/zcash_client_backend/wallet/struct.NoteId.html) to obtain one independently observed output. On the buyer machine only, pipe a JSON object with expected and observed fields matching ReturnClaim and Note in src/buyer/receipt.ts to `node scripts/receipt.ts`. Only consistency of supplied fields can be checked. The merchant’s broadcast cannot stand in for a wallet observation. A wallet scanner is not bundled or verified. No BSC/ZEC pair is publicly linked.
@@ -101,7 +90,7 @@ Built by KYUMIN KIM with OpenAI Codex assistance. Original code, system fonts an
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The [walkthrough manifest](deployments/walkthrough.json) lists the updated release files. The signed-out checks in the prior release record cover the preceding playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the current web release, check out this revision, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
 
 ### Replay the threshold with public compact blocks
 

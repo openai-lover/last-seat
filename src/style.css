@@ -29,3 +29,4 @@ body{background:#4d1727;color:#fff3df;width:min(1160px,92%);margin:0 auto;paddin
  .counter button{min-height:38px;padding:6px 9px}.counter input{font-size:14px;width:81px;margin:0 1px;padding:6px}
  .counter small{font-size:11px}
 }
+footer .watch{display:inline-block;font-weight:700;color:inherit;text-underline-offset:3px;margin-inline-start:12px}footer .watch:hover{text-decoration-thickness:2px}

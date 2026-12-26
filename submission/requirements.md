@@ -1,37 +1,26 @@
-# Account check · SUBMITTED
+# Last Seat · submission and evidence
 
-## Current browser check
-
-Run Noir check compares two saved Zcash testnet sources across 10 linked blocks. Nine confirmations leave the sample pending. Break the chain or subtract one zatoshi to see the refund stay open. The Noir Wallet SDK uses a local provider. The ticket and refund are simulated. No shielded transfer or wallet scan was performed.
+## Submission receipt · SUBMITTED
 
 2026-12-25 UTC · [Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671282091683843) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
-Two independent eth_call simulations on one BSC testnet provider executed the seat logic without persisting state. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+[Form fields](form.en.md) · [Saved URLs](links.json) · [Judge walkthrough](judge.en.md)
 
-[Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
+The four submitted destinations are the public codebase, live app, introductory X post and pitch. The English walkthrough shows one public ticket issuance and the redacted shielded refund check. See the [release manifest](../deployments/walkthrough.json) and [video checks](../media/qc.json).
 
-## Earlier event and technical review
+## Shielded Labs × NoirWallet
 
-# Public event checks
+The [partner brief](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) calls for a verifiable ZEC flow connected to BNB Chain, public source, reproduction instructions, evidence and identification of new work. The saved brief encourages native ZEC and the NoirWallet adapter. The [BNB Chain announcement](https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes) lists a closing time of 15 January 2027 at 23:59 UTC.
 
-Read on 2026-12-25 at 10:20 UTC. This record covers published rules only. Account status, dashboard notices, required form fields beyond public instructions and any actual receipts require separate confirmation.
+| Check | Evidence and limits |
+| --- | --- |
+| Public BSC deployment | [LastSeatDemo](https://testnet.bscscan.com/address/0x6f8A3aFc06CEfc80C9F222cc3b9b49302832A380), [Seat](https://testnet.bscscan.com/address/0xA2955586A124E3EaCdF3EB4c659826Bad34A0028) and [desk](https://testnet.bscscan.com/address/0x69f9C9B5F4dea0a9F0cd90Ec4A3885828b390bd9) are on chain 97. The [two mined transactions](../evidence/seat-public.json) show one issue after expiry. The operator supplied the payment reports and scan clearance. |
+| Shielded flow | The [wallet report](../evidence/zcash-trial/evidence.json) records one actual Ironwood testnet refund using free TAZ. The buyer scan and full decryption agreed. The unrelated wallet found no note. The nine-block rescan remained pending. The ten-block scan passed. |
+| Connection between records | The [local comparison](../scripts/link-refund.mjs) checked the salted order commitment against the deployment input and private memo. The [redacted result](../evidence/refund-binding.json) confirms the local match. The public record omits the private opening, note and identifiers. An independent viewer cannot verify the original private receipt from that summary. |
+| Reproduction and additions | [Source and setup](../README.md), [standalone Rust trial](../evidence/zcash-trial/README.md), [baseline](../PREEXISTING.md). The mined BSC issuance and shielded receipt supersede the [earlier read-only experiment](../evidence/network-boundary.md). The [Noir harness](../src/adapter/noir.ts) remains local. |
 
-[HackQuest event and partner briefs](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) showed registration and submissions open. The [BNB Chain announcement](https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes) gives the submission window as December 15, 2026 at 12:00 UTC through January 15, 2027 at 23:59 UTC (January 16 at 08:59 KST). Internal target is 24 hours earlier. Judging closes January 22 at 23:59 UTC. HackQuest labels this last time as a reward announcement. BNB Chain places finalist presentations and results later, without a confirmed date or attendance policy. Keep all evidence accessible through those events and recheck the live form before submitting.
+The claim is limited to a testnet refund with a private local comparison. There is no independently observed customer, live Noir provider or automatic settlement on BSC. The on-chain mock obligation remains open. The organizer determines whether these records meet the prize standard.
 
-Four distinct URLs are required for the source, working website, introductory X post and pitch video. See links.json for actual availability. A draft, registration, gallery entry, or partner response alone does not prove final acceptance. Test each URL in a signed-out browser, including playback and the complete demo.
-
-The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful-Web3-Hackathon-Project-Submissions) recommends public code, setup instructions, address and explorer links for deployments and a working demo. It generally allows genuinely independent projects and adapted previous work while ruling out lightly modified duplicates. The event pages do not confirm this account's entry limit, team-size limits, eligibility for a solo applicant resident in South Korea, a blanket requirement that all code be new, or a universal license or AI disclosure policy. The AI preparation prompt does not settle submission policy. Document prior contributions, AI use, rights and dependency licenses. Participant eligibility and all account-specific checks remain unverified.
-
-## Partner checks
-
-- Shielded Labs and NoirWallet require verifiable ZEC activity connected to BNB Chain, code, reproduction and proof. Identify additions to prior work. Native ZEC and the adapter are encouraged.
-
-BSC deployment and native shielded payment demonstration remain unverified. No claim of end-to-end eligibility. The local VM, address parser and Noir SDK request harness are reproducible. Wallet-level receipt evidence remains necessary.
-
-## Publication check
-
-[Source](https://github.com/openai-lover/last-seat) · [Demo](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
-
-Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. See the dated submission record above for the current status.
+The [platform guide](https://www.hackquest.io/blog/Best-Practices-for-Successful-Web3-Hackathon-Project-Submissions) gives general submission guidance. The submission receipt confirms the entry. It does not determine participant eligibility, finalist obligations or awards.

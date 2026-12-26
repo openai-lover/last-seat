@@ -1,12 +1,30 @@
 # Last Seat
 
-## Judge walkthrough · 26 December 2026
+## HackQuest update · 26 December 2026
 
-Run Noir check compares two saved Zcash testnet sources across 10 linked blocks. Nine confirmations leave the sample pending. Break the chain or subtract one zatoshi to see the refund stay open. The Noir Wallet SDK uses a local provider. The ticket and refund are simulated. No shielded transfer or wallet scan was performed.
+### Description
 
-[Open the interactive check](https://last-seat-kyuminkim.vercel.app/) · [Watch the new pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
+A’s payment is late and B has the last ticket. Can A verify a refund without taking B’s seat? Last Seat pairs public BNB ticket issuance with a private Zcash wallet check for the same order.
 
-## Previous submission record
+### Progress
+
+BSC testnet issued one ticket to B. A’s Zcash testnet wallet found one shielded Ironwood refund. Its memo and amount matched the order. The nine-block rescan stayed pending. Ten blocks met the rule. A copy one zatoshi short failed.
+
+### Deployment
+
+BSC testnet (97) · LastSeatDemo 0x6f8A3aFc06CEfc80C9F222cc3b9b49302832A380. One operator ran both test wallets. The late payment and scan clearance were simulated. The local refund check leaves the BSC obligation open.
+
+[Seat contract](https://testnet.bscscan.com/address/0xA2955586A124E3EaCdF3EB4c659826Bad34A0028) · [Replacement desk](https://testnet.bscscan.com/address/0x69f9C9B5F4dea0a9F0cd90Ec4A3885828b390bd9) · [Reservation](https://testnet.bscscan.com/tx/0xf522db32121eb4abb63bf3380ecbdfcd86a73e30876888eaf14fecd43e2a6c6a) · [Ticket issuance](https://testnet.bscscan.com/tx/0xc945f94f600e026d04a78461220dafa2666910702d38b028a8737b4db75a7ad7) · [Wallet experiment](../evidence/zcash-trial/README.md) · [Order comparison](../evidence/refund-binding.json)
+
+## What judges can check
+
+Choose **Check both testnets** in the [live app](https://last-seat-kyuminkim.vercel.app/). Remove the issue event from a copy of the saved timeline. The check fails even though the refund report still matches. Restore the event to recover one issue.
+
+The public contract commits to a salted order. The shielded memo carries that commitment and the approved quantity. A local comparison checks the opening, recipient, output and amount. The public report withholds the original receipt, so it cannot independently prove a private payment. The Rust wallet performed the actual testnet scan. The Noir Wallet SDK exercise uses a local provider. No bridge, automatic settlement or real funds were involved.
+
+## Submission history
+
+The original receipt predates the new video. Its address is unchanged. The X link points to the existing submission until a new post is verified.
 
 ## HackQuest entry fields
 
@@ -28,27 +46,9 @@ Custom Track — Shielded Labs × NoirWallet
 
 HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
-Two independent eth_call simulations on one BSC testnet provider executed the seat logic without persisting state. Two Zcash testnet sources agreed on historical data. Shielded payment, scan and refund remain simulated. [Network evidence](../evidence/network-boundary.md).
+## Credits
 
-## Saved project profile
-
-The last seat belongs to B. Can the late buyer get a shielded refund without moving the ticket? Change one zatoshi to test the refund check.
-
-Last Seat separates ticket ownership from refund evidence. Replay an expired reservation and late payment. The contract issues one ticket to B. Remove one zatoshi from the simulated amount received by A and the claim reopens, even if the merchant recorded a refund. A real wallet would still have to scan the output.
-
-Two temporary BSC testnet calls each issued one synthetic seat and rejected six conflicting calls. Two Zcash testnet sources agreed on historical blocks unrelated to this purchase. The Noir Wallet SDK ran with a simulated provider. No real ZEC payment, refund or public contract deployment occurred.
-
-KYUMIN KIM is the solo builder of Last Seat. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
-
-## Supporting project description
-
-Shielded Labs × NoirWallet — Bringing ZEC to BNB Chain · KYUMIN KIM · solo
-
-One seat. One protected refund.
-
-A late buyer needs a refund without taking another buyer’s seat. A locally executed Solidity contract issues a ticket only to the current generation. A merchant ledger survives duplicate notices. A separate buyer-side check compares the synthetic shielded output to the net amount and return reference. The Noir Wallet SDK uses a recording provider. Real shielded receipt, BSC deployment and wallet scanner integration are pending.
-
-Replay the expiration, inspect the seat event, then reduce the expected refund by one zatoshi. The claim stays open. The merchant must act honestly. OpenAI Codex assisted development, testing and presentation. No redistribution license selected.
+KYUMIN KIM built Last Seat as a solo project with OpenAI Codex assistance for implementation, testing, design and English media. The [original concept](../PREEXISTING.md) predates the code. This round adds persistent BSC issuance, an actual testnet refund, a Rust recipient scan and a local order comparison.
 
 ## Review links
 

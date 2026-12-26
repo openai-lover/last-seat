@@ -1,51 +1,53 @@
 # Last Seat
 
-00:00:00  What if a payment arrives after the last seat is taken?
+00:00:00  You paid too late, and someone else got the last seat.
 
-00:00:04  In this simulation, A pays after B reserves the seat.
+00:00:04  How can you tell if your refund actually arrived?
 
-00:00:08  B paid on time and holds the only ticket for F twelve.
+00:00:08  In this rehearsal, buyer B gets the only ticket.
 
-00:00:13  A chose a shielded return address before paying for the seat.
+00:00:13  Let’s check what happened on two public test networks.
 
-00:00:18  The merchant records a refund in this simulated payment flow.
+00:00:18  The late payment and the merchant’s scan were simulated.
 
-00:00:23  Can A verify the money arrived in their wallet?
+00:00:23  The shielded refund on the Zcash test network was real.
 
-00:00:27  We restart the merchant and reopen the stored refund record.
+00:00:27  Back in the simulation, the merchant restarts during the refund.
 
-00:00:32  A duplicate notice arrives, but no second dispatch occurs.
+00:00:32  A second notice finds the same record, so nothing goes out twice.
 
-00:00:37  A simulated wallet output matches the exact refund amount.
+00:00:37  Now look at the receiving wallet’s test results.
 
-00:00:41  We still need a real shielded payment to confirm delivery.
+00:00:41  One private output matched the order and the exact amount.
 
-00:00:45  A shielded payment can leave the merchant without a return address.
+00:00:45  The order has a public commitment on BNB Smart Chain.
 
-00:00:51  An encrypted memo carries the approved address and an order reference.
+00:00:51  The sending wallet put the same commitment in an encrypted memo.
 
-00:00:57  The merchant checks both against the original reservation before acting.
+00:00:57  The buyer’s wallet checked it without showing the ticket site the note.
 
-00:01:04  Two sellers share one seat contract in this local execution.
+00:01:04  The seat contract issued one ticket after 128 seconds.
 
-00:01:10  Only the current reservation can claim the last available ticket.
+00:01:10  Remove that event from a copy, and the ticket check fails.
 
-00:01:16  The contract still relies on the merchant to report Zcash payments.
+00:01:16  Restore it, and the two reservations lead to just one ticket again.
 
-00:01:23  We tested all six ways to repeat the two payment notices.
+00:01:23  But a ticket contract can’t tell whether a private refund arrived.
 
-00:01:29  A lost reply leaves the broadcast uncertain after a restart.
+00:01:29  Replaying nine confirmations left the wallet check pending.
 
-00:01:35  Two servers agreed on ten linked blocks from the Zcash test network.
+00:01:35  At ten, the wallet matched the memo, the recipient and the amount.
 
-00:01:41  Now reduce our simulated refund by one zatoshi.
+00:01:42  This separate Noir Wallet simulation uses a local provider.
 
-00:01:47  The claim stays open. This test never sent money to a wallet.
+00:01:48  Subtract one zatoshi, and the simulated refund falls short.
 
-00:01:54  Restore the full amount and the simulated output matches again.
+00:01:54  Restoring the full amount passes the check without sending funds.
 
-00:02:00  An unresolved refund can go to the organizer for review.
+00:02:00  One operator controlled both wallets in the test transfer.
 
-00:02:05  The ticket contract cannot force a merchant to return funds.
+00:02:05  The public report alone can’t prove repayment.
 
-00:02:10  Replay the last seat and check the refund yourself.
+00:02:09  Choose Check both testnets and try removing the issue event.
+
+[Check both testnets](https://last-seat-kyuminkim.vercel.app/)

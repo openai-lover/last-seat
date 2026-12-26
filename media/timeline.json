@@ -1,45 +1,367 @@
 {
   "title": "Last Seat",
   "duration": 135,
+  "website": "https://last-seat-kyuminkim.vercel.app/",
+  "viewport": [
+    1440,
+    720
+  ],
+  "thumb": 41,
+  "checks": [
+    2,
+    3,
+    10,
+    15,
+    20,
+    25,
+    29,
+    33,
+    38,
+    41,
+    47,
+    53,
+    57,
+    67,
+    72,
+    80,
+    85,
+    90,
+    92,
+    96,
+    98,
+    104,
+    107,
+    111,
+    118,
+    122,
+    127,
+    132,
+    134
+  ],
+  "captions": [
+    [
+      0.16,
+      3.76,
+      "You paid too late, and someone else got the last seat."
+    ],
+    [
+      4.16,
+      7.76,
+      "How can you tell if your refund actually arrived?"
+    ],
+    [
+      8.16,
+      12.76,
+      "In this rehearsal, buyer B gets the only ticket."
+    ],
+    [
+      13.16,
+      17.76,
+      "Let’s check what happened on two public test networks."
+    ],
+    [
+      18.16,
+      22.76,
+      "The late payment and the merchant’s scan were simulated."
+    ],
+    [
+      23.16,
+      26.76,
+      "The shielded refund on the Zcash test network was real."
+    ],
+    [
+      27.16,
+      31.76,
+      "Back in the simulation, the merchant restarts during the refund."
+    ],
+    [
+      32.16,
+      36.76,
+      "A second notice finds the same record, so nothing goes out twice."
+    ],
+    [
+      37.16,
+      40.76,
+      "Now look at the receiving wallet’s test results."
+    ],
+    [
+      41.16,
+      44.76,
+      "One private output matched the order and the exact amount."
+    ],
+    [
+      45.16,
+      50.76,
+      "The order has a public commitment on BNB Smart Chain."
+    ],
+    [
+      51.16,
+      56.76,
+      "The sending wallet put the same commitment in an encrypted memo."
+    ],
+    [
+      57.16,
+      63.76,
+      "The buyer’s wallet checked it without showing the ticket site the note."
+    ],
+    [
+      64.16,
+      69.76,
+      "The seat contract issued one ticket after 128 seconds."
+    ],
+    [
+      70.16,
+      75.76,
+      "Remove that event from a copy, and the ticket check fails."
+    ],
+    [
+      76.16,
+      82.76,
+      "Restore it, and the two reservations lead to just one ticket again."
+    ],
+    [
+      83.16,
+      88.76,
+      "But a ticket contract can’t tell whether a private refund arrived."
+    ],
+    [
+      89.16,
+      94.76,
+      "Replaying nine confirmations left the wallet check pending."
+    ],
+    [
+      95.16,
+      101.76,
+      "At ten, the wallet matched the memo, the recipient and the amount."
+    ],
+    [
+      102.16,
+      107.76,
+      "This separate Noir Wallet simulation uses a local provider."
+    ],
+    [
+      108.16,
+      113.76,
+      "Subtract one zatoshi, and the simulated refund falls short."
+    ],
+    [
+      114.16,
+      119.76,
+      "Restoring the full amount passes the check without sending funds."
+    ],
+    [
+      120.16,
+      124.76,
+      "One operator controlled both wallets in the test transfer."
+    ],
+    [
+      125.16,
+      128.76,
+      "The public report alone can’t prove repayment."
+    ],
+    [
+      129.16,
+      134.76,
+      "Choose Check both testnets and try removing the issue event."
+    ]
+  ],
   "actions": [
     [
-      0.4,
+      0,
+      "hover",
+      "[data-next]"
+    ],
+    [
+      0.27,
       "click",
-      "[data-run]"
+      "[data-next]"
+    ],
+    [
+      3.2,
+      "click",
+      "[data-next]"
+    ],
+    [
+      5.9,
+      "click",
+      "[data-next]"
+    ],
+    [
+      8.1,
+      "click",
+      "[data-next]"
+    ],
+    [
+      12.5,
+      "hover",
+      "[data-testnets]"
+    ],
+    [
+      13,
+      "click",
+      "[data-testnets]",
+      "measured"
+    ],
+    [
+      14.1,
+      "focus",
+      "both"
+    ],
+    [
+      18,
+      "focus",
+      "scenario"
+    ],
+    [
+      23,
+      "focus",
+      "transfer"
+    ],
+    [
+      26.5,
+      "click",
+      "[data-close]"
+    ],
+    [
+      26.6,
+      "click",
+      "[data-next]"
+    ],
+    [
+      26.8,
+      "click",
+      "[data-next]"
+    ],
+    [
+      27,
+      "click",
+      "[data-next]"
+    ],
+    [
+      32,
+      "click",
+      "[data-next]"
+    ],
+    [
+      36.4,
+      "click",
+      "[data-next]"
+    ],
+    [
+      36.6,
+      "hover",
+      "[data-testnets]"
+    ],
+    [
+      37,
+      "click",
+      "[data-testnets]",
+      "measured"
+    ],
+    [
+      38.6,
+      "focus",
+      "buyer"
+    ],
+    [
+      41,
+      "focus",
+      "output"
     ],
     [
       45,
-      "click",
-      "[data-evidence]"
+      "focus",
+      "commitment"
     ],
     [
-      63.1,
-      "click",
-      "[data-close]"
+      51,
+      "focus",
+      "memo"
+    ],
+    [
+      57,
+      "focus",
+      "private"
     ],
     [
       64,
-      "click",
-      "[data-seat]"
+      "focus",
+      "issue"
     ],
     [
-      82.1,
+      69.4,
+      "hover",
+      "[data-remove-issue]"
+    ],
+    [
+      70,
       "click",
-      "[data-close]"
+      "[data-remove-issue]",
+      "rejected",
+      "reject"
+    ],
+    [
+      75.5,
+      "hover",
+      "[data-remove-issue]"
+    ],
+    [
+      76,
+      "click",
+      "[data-remove-issue]",
+      "measured",
+      "restore"
     ],
     [
       83,
-      "click",
-      "[data-all]"
+      "focus",
+      "obligation"
     ],
     [
-      101.1,
+      89,
+      "focus",
+      "nine"
+    ],
+    [
+      95,
+      "focus",
+      "ten"
+    ],
+    [
+      101.3,
       "click",
       "[data-close]"
+    ],
+    [
+      101.6,
+      "hover",
+      "[data-verify-now]"
     ],
     [
       102,
       "click",
+      "[data-verify-now]",
+      "Exact amount matched"
+    ],
+    [
+      107.45,
+      "hover",
+      "[data-fault]"
+    ],
+    [
+      108,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      108.6,
+      "click",
+      "[data-verify-now]",
+      "One zatoshi short"
+    ],
+    [
+      113.5,
+      "hover",
       "[data-fault]"
     ],
     [
@@ -48,162 +370,42 @@
       "[data-fault]"
     ],
     [
+      114.6,
+      "click",
+      "[data-verify-now]",
+      "Exact amount matched"
+    ],
+    [
+      119.3,
+      "hover",
+      "[data-testnets]"
+    ],
+    [
       120,
       "click",
-      "[data-evidence]"
+      "[data-testnets]",
+      "measured",
+      "operator"
+    ],
+    [
+      125,
+      "focus",
+      "limit"
+    ],
+    [
+      128.6,
+      "click",
+      "[data-close]"
+    ],
+    [
+      128.8,
+      "click",
+      "[data-restart]"
     ],
     [
       129,
-      "click",
-      "[data-close]"
+      "hover",
+      "[data-testnets]"
     ]
-  ],
-  "captions": [
-    [
-      0.16,
-      3.74,
-      "What if a payment arrives after the last seat is taken?"
-    ],
-    [
-      4.16,
-      7.74,
-      "In this simulation, A pays after B reserves the seat."
-    ],
-    [
-      8.16,
-      12.74,
-      "B paid on time and holds the only ticket for F twelve."
-    ],
-    [
-      13.16,
-      17.74,
-      "A chose a shielded return address before paying for the seat."
-    ],
-    [
-      18.16,
-      22.74,
-      "The merchant records a refund in this simulated payment flow."
-    ],
-    [
-      23.16,
-      26.74,
-      "Can A verify the money arrived in their wallet?"
-    ],
-    [
-      27.16,
-      31.74,
-      "We restart the merchant and reopen the stored refund record."
-    ],
-    [
-      32.16,
-      36.74,
-      "A duplicate notice arrives, but no second dispatch occurs."
-    ],
-    [
-      37.16,
-      40.74,
-      "A simulated wallet output matches the exact refund amount."
-    ],
-    [
-      41.16,
-      44.74,
-      "We still need a real shielded payment to confirm delivery."
-    ],
-    [
-      45.16,
-      50.74,
-      "A shielded payment can leave the merchant without a return address."
-    ],
-    [
-      51.16,
-      56.74,
-      "An encrypted memo carries the approved address and an order reference."
-    ],
-    [
-      57.16,
-      63.74,
-      "The merchant checks both against the original reservation before acting."
-    ],
-    [
-      64.16,
-      69.74,
-      "Two sellers share one seat contract in this local execution."
-    ],
-    [
-      70.16,
-      75.74,
-      "Only the current reservation can claim the last available ticket."
-    ],
-    [
-      76.16,
-      82.74,
-      "The contract still relies on the merchant to report Zcash payments."
-    ],
-    [
-      83.16,
-      88.74,
-      "We tested all six ways to repeat the two payment notices."
-    ],
-    [
-      89.16,
-      94.74,
-      "A lost reply leaves the broadcast uncertain after a restart."
-    ],
-    [
-      95.12,
-      101.45,
-      "Two servers agreed on ten linked blocks from the Zcash test network."
-    ],
-    [
-      101.72,
-      107.25,
-      "Now reduce our simulated refund by one zatoshi."
-    ],
-    [
-      107.52,
-      113.85,
-      "The claim stays open. This test never sent money to a wallet."
-    ],
-    [
-      114.16,
-      119.74,
-      "Restore the full amount and the simulated output matches again."
-    ],
-    [
-      120.16,
-      124.74,
-      "An unresolved refund can go to the organizer for review."
-    ],
-    [
-      125.16,
-      129.74,
-      "The ticket contract cannot force a merchant to return funds."
-    ],
-    [
-      130.16,
-      134.74,
-      "Replay the last seat and check the refund yourself."
-    ]
-  ],
-  "thumb": 104,
-  "checks": [
-    2,
-    92,
-    98,
-    104,
-    111,
-    118,
-    134
-  ],
-  "viewport": [
-    1440,
-    720
-  ],
-  "replayHz": 2,
-  "website": "last-seat-kyuminkim.vercel.app",
-  "verification": [
-    94.75,
-    114,
-    "Exact amount matched"
   ]
 }
