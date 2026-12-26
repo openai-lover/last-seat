@@ -1,0 +1,481 @@
+{
+  "scope": "Ten consecutive compact blocks per public Zcash testnet source. No claim about wallet receipts or ownership.",
+  "at": "2026-12-26T08:49:32.523Z",
+  "sources": [
+    {
+      "url": "https://testnet.lwd.zfnd.org",
+      "calls": [
+        {
+          "method": "GetLightdInfo",
+          "ok": true,
+          "ms": 166
+        },
+        {
+          "method": "GetLatestBlock",
+          "ok": true,
+          "ms": 86
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 98
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 1003
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 706
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 543
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 638
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 552
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 485
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 139
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 95
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 98
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 95
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 92
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 95
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 166
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 94
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 91
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 94
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 95
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 100
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 96
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 97
+        }
+      ],
+      "blocks": [
+        {
+          "height": 4775130,
+          "depth": 10918,
+          "hashInternal": "6f276485d28fb4758fdaef469ab859fca2f1cd0a298f9cb327feea7108750000",
+          "prevHashInternal": "d9e44a379c62a959fca2ac58f1293c6336edb8fe55729210ab8d6a8059030000",
+          "time": 1798001863,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 2,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775131,
+          "depth": 10917,
+          "hashInternal": "027c39cc4fbcac1f9032599448cbab97709902ca1cf77763c13e3338f9150000",
+          "prevHashInternal": "6f276485d28fb4758fdaef469ab859fca2f1cd0a298f9cb327feea7108750000",
+          "time": 1798001893,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775132,
+          "depth": 10916,
+          "hashInternal": "e0214cdd0b60014f13b97386604b8ef79e7e65e987fe2c9352f03f63600b0000",
+          "prevHashInternal": "027c39cc4fbcac1f9032599448cbab97709902ca1cf77763c13e3338f9150000",
+          "time": 1798001901,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775133,
+          "depth": 10915,
+          "hashInternal": "ab98ba9ded278cdc7d1dcb4476c87778112aaee6283206439ff1b7e9c71b0000",
+          "prevHashInternal": "e0214cdd0b60014f13b97386604b8ef79e7e65e987fe2c9352f03f63600b0000",
+          "time": 1798001904,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775134,
+          "depth": 10914,
+          "hashInternal": "d3ebca42b6b23611f589ffecf63441a259c41398cf9c84441772e98fff420000",
+          "prevHashInternal": "ab98ba9ded278cdc7d1dcb4476c87778112aaee6283206439ff1b7e9c71b0000",
+          "time": 1798001967,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775135,
+          "depth": 10913,
+          "hashInternal": "6d1b7323c4d96d56d55e52af337266104dfc435e34f76fb8009fa421c51f0000",
+          "prevHashInternal": "d3ebca42b6b23611f589ffecf63441a259c41398cf9c84441772e98fff420000",
+          "time": 1798002001,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775136,
+          "depth": 10912,
+          "hashInternal": "4d7541032e00cfa3df49b5f4492b7e1a30f95dd356c5df391f75cea344100000",
+          "prevHashInternal": "6d1b7323c4d96d56d55e52af337266104dfc435e34f76fb8009fa421c51f0000",
+          "time": 1798002027,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775137,
+          "depth": 10911,
+          "hashInternal": "4582028f32ef8ae93a5521a212f680a30488a2d7bef2da2a1527e679c61a0000",
+          "prevHashInternal": "4d7541032e00cfa3df49b5f4492b7e1a30f95dd356c5df391f75cea344100000",
+          "time": 1798002038,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775138,
+          "depth": 10910,
+          "hashInternal": "1c241e3fb86ab6de6293a011f56abd3f22dd447a8a2938f44d0c376826040000",
+          "prevHashInternal": "4582028f32ef8ae93a5521a212f680a30488a2d7bef2da2a1527e679c61a0000",
+          "time": 1798002046,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775139,
+          "depth": 10909,
+          "hashInternal": "aa65c67595123bc9608ffe26098fbe9f1acbe46b59267a9e5a641ec8d21a0000",
+          "prevHashInternal": "1c241e3fb86ab6de6293a011f56abd3f22dd447a8a2938f44d0c376826040000",
+          "time": 1798002070,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        }
+      ],
+      "chain": "test",
+      "tip": 4786047,
+      "checked": true
+    },
+    {
+      "url": "https://testnet.zec.rocks",
+      "calls": [
+        {
+          "method": "GetLightdInfo",
+          "ok": true,
+          "ms": 141
+        },
+        {
+          "method": "GetLatestBlock",
+          "ok": true,
+          "ms": 145
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 184
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 214
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 180
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 214
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 212
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 185
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 180
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 180
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 186
+        },
+        {
+          "method": "GetBlock",
+          "ok": true,
+          "ms": 209
+        }
+      ],
+      "blocks": [
+        {
+          "height": 4775130,
+          "depth": 10918,
+          "hashInternal": "6f276485d28fb4758fdaef469ab859fca2f1cd0a298f9cb327feea7108750000",
+          "prevHashInternal": "d9e44a379c62a959fca2ac58f1293c6336edb8fe55729210ab8d6a8059030000",
+          "time": 1798001863,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 2,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775131,
+          "depth": 10917,
+          "hashInternal": "027c39cc4fbcac1f9032599448cbab97709902ca1cf77763c13e3338f9150000",
+          "prevHashInternal": "6f276485d28fb4758fdaef469ab859fca2f1cd0a298f9cb327feea7108750000",
+          "time": 1798001893,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775132,
+          "depth": 10916,
+          "hashInternal": "e0214cdd0b60014f13b97386604b8ef79e7e65e987fe2c9352f03f63600b0000",
+          "prevHashInternal": "027c39cc4fbcac1f9032599448cbab97709902ca1cf77763c13e3338f9150000",
+          "time": 1798001901,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775133,
+          "depth": 10915,
+          "hashInternal": "ab98ba9ded278cdc7d1dcb4476c87778112aaee6283206439ff1b7e9c71b0000",
+          "prevHashInternal": "e0214cdd0b60014f13b97386604b8ef79e7e65e987fe2c9352f03f63600b0000",
+          "time": 1798001904,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775134,
+          "depth": 10914,
+          "hashInternal": "d3ebca42b6b23611f589ffecf63441a259c41398cf9c84441772e98fff420000",
+          "prevHashInternal": "ab98ba9ded278cdc7d1dcb4476c87778112aaee6283206439ff1b7e9c71b0000",
+          "time": 1798001967,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775135,
+          "depth": 10913,
+          "hashInternal": "6d1b7323c4d96d56d55e52af337266104dfc435e34f76fb8009fa421c51f0000",
+          "prevHashInternal": "d3ebca42b6b23611f589ffecf63441a259c41398cf9c84441772e98fff420000",
+          "time": 1798002001,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775136,
+          "depth": 10912,
+          "hashInternal": "4d7541032e00cfa3df49b5f4492b7e1a30f95dd356c5df391f75cea344100000",
+          "prevHashInternal": "6d1b7323c4d96d56d55e52af337266104dfc435e34f76fb8009fa421c51f0000",
+          "time": 1798002027,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775137,
+          "depth": 10911,
+          "hashInternal": "4582028f32ef8ae93a5521a212f680a30488a2d7bef2da2a1527e679c61a0000",
+          "prevHashInternal": "4d7541032e00cfa3df49b5f4492b7e1a30f95dd356c5df391f75cea344100000",
+          "time": 1798002038,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775138,
+          "depth": 10910,
+          "hashInternal": "1c241e3fb86ab6de6293a011f56abd3f22dd447a8a2938f44d0c376826040000",
+          "prevHashInternal": "4582028f32ef8ae93a5521a212f680a30488a2d7bef2da2a1527e679c61a0000",
+          "time": 1798002046,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        },
+        {
+          "height": 4775139,
+          "depth": 10909,
+          "hashInternal": "aa65c67595123bc9608ffe26098fbe9f1acbe46b59267a9e5a641ec8d21a0000",
+          "prevHashInternal": "1c241e3fb86ab6de6293a011f56abd3f22dd447a8a2938f44d0c376826040000",
+          "time": 1798002070,
+          "saplingCommitments": 411259,
+          "orchardCommitments": 252994,
+          "saplingOutputs": 0,
+          "orchardActions": 0
+        }
+      ],
+      "chain": "test",
+      "tip": 4786047,
+      "checked": true
+    }
+  ],
+  "walletScans": 0,
+  "confirmedReceipts": 0,
+  "selection": "Deliberate sample of public Sapling tree growth. No account or transaction filter. No payment attribution.",
+  "twoSourcesAgree": true,
+  "finishedAt": "2026-12-26T08:49:41.707Z"
+}

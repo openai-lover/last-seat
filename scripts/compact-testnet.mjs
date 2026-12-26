@@ -74,16 +74,18 @@ for(const url of origin){
   clients.push({client,entry})
  }catch(e){entry.error=e.code||e.message;client.destroy()}
 }
+const windowMode=process.argv.includes('--depth')
 const fixed=process.argv.find(x=>/^\d{6,9}$/.test(x))
-let height=fixed?Number(fixed):Math.min(...clients.map(x=>x.entry.tip))-10
+const sapling=windowMode&&process.argv.includes('--sapling')
+let height=fixed?Number(fixed):Math.min(...clients.map(x=>x.entry.tip))-(windowMode?20:10)
 if(!fixed&&process.argv.includes('--activity')&&clients.length){
  const {client,entry}=clients[0]
- report.selection='Deliberate sample of public Orchard tree growth. No account or transaction filter. No payment attribution.'
+ report.selection='Deliberate sample of public '+(sapling?'Sapling':'Orchard')+' tree growth. No account or transaction filter. No payment attribution.'
  try{
   const count=async height=>{
    const block=await rpc(client,'GetBlock',entry,heightMessage(height))
    a.equal(block.get(2),height)
-   const n=fields(block.get(8)).get(2)
+   const n=fields(block.get(8)).get(sapling?1:2)
    a.ok(Number.isSafeInteger(n)&&n>0)
    return n
   }
@@ -95,12 +97,12 @@ if(!fixed&&process.argv.includes('--activity')&&clients.length){
    if(await count(mid)<n)lo=mid
    else hi=mid
   }
-  height=lo
+  height=sapling?hi:lo
  }catch(e){report.selectionError=e.code||e.message;process.exitCode=1}
 }
 for(const {client,entry} of clients){
  try{
-  for(const h of [height,height+1]){
+  for(const h of Array.from({length:windowMode?10:2},(_,i)=>height+i)){
    const block=await rpc(client,'GetBlock',entry,heightMessage(h))
    a.equal(block.get(2),h)
    const meta=fields(block.get(8))
@@ -113,7 +115,8 @@ for(const {client,entry} of clients){
   a.equal(y.saplingCommitments-x.saplingCommitments,y.saplingOutputs)
   a.equal(y.orchardCommitments-x.orchardCommitments,y.orchardActions)
   a.ok(y.depth>=10)
-  if(report.selection)a.ok(y.orchardActions>0)
+  if(sapling)a.ok(x.saplingOutputs>0)
+  else if(report.selection)a.ok(y.orchardActions>0)
   entry.checked=true
  }catch(e){entry.error=e.code||e.message}
  finally{client.destroy()}
@@ -122,5 +125,6 @@ const [first,second]=report.sources
 report.twoSourcesAgree=!!(first.checked&&second.checked&&first.blocks.every((b,i)=>b.hashInternal===second.blocks[i].hashInternal))
 report.finishedAt=new Date().toISOString()
 console.log(JSON.stringify(report,null,2))
-if(process.argv.includes('--record'))writeFileSync('evidence/compact-testnet.json',JSON.stringify(report,null,2)+'\n')
+if(windowMode)report.scope='Ten consecutive compact blocks per public Zcash testnet source. No claim about wallet receipts or ownership.'
+if(process.argv.includes('--record')&&report.twoSourcesAgree&&!report.selectionError)writeFileSync(windowMode?'evidence/depth.json':'evidence/compact-testnet.json',JSON.stringify(report,null,2)+'\n')
 if(!report.twoSourcesAgree)process.exitCode=1

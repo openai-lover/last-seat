@@ -1,12 +1,16 @@
 # Last Seat
 
+## Current browser check
+
+Run Noir check compares two saved Zcash testnet sources across 10 linked blocks. Nine confirmations leave the sample pending. Break the chain or subtract one zatoshi to see the refund stay open. The Noir Wallet SDK uses a local provider. The ticket and refund are simulated. No shielded transfer or wallet scan was performed.
+
 ## Judge walkthrough · 26 December 2026
 
-Run Noir check parses a test receiver and compares a refund amount you can edit. Subtract one zatoshi to keep the refund open. The Noir Wallet SDK uses a local provider. Seats and reservation history vary in the tests. The BSC and Zcash reads are separate. No live ZEC transfer or wallet receipt.
+**Run Noir check** compares ten saved Zcash testnet blocks from two servers, parses a test receiver and checks an editable synthetic refund. Subtract one zatoshi to keep the refund open. The Noir Wallet SDK uses a local provider. Seats and reservation history vary in the tests. The BSC and Zcash reads are separate. No live ZEC transfer or wallet receipt.
 
 [Open the interactive check](https://last-seat-kyuminkim.vercel.app/) · [Watch the new pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
-[Interactive demo](https://last-seat-kyuminkim.vercel.app/) · [English pitch · silent](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/last-seat/blob/c5d87ffb5b0579e0304b726a03dd3221cb6d754f/src/adapter/noir.ts) · [Release checks](deployments/release.json)
+[Interactive demo](https://last-seat-kyuminkim.vercel.app/) · [English pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/last-seat/blob/c5d87ffb5b0579e0304b726a03dd3221cb6d754f/src/adapter/noir.ts) · [Release checks](deployments/release.json)
 
 **One seat. One protected refund.** A paid after the final reservation expired. Can the merchant demonstrate the refund in A’s own wallet? This is a **synthetic ZEC rehearsal with real local Solidity execution**. No funds were broadcast. A live shielded payment and a BSC deployment are still missing.
 
@@ -64,3 +68,13 @@ Built by KYUMIN KIM with OpenAI Codex assistance. Original code, system fonts an
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
 The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+
+### Replay the threshold with public compact blocks
+
+**Run Noir check** now compares two captured sequences of ten Zcash testnet compact blocks. On 26 December 2026, [ZF](https://testnet.lwd.zfnd.org) and [zec.rocks](https://testnet.zec.rocks) each returned heights 4,775,130 through 4,775,139. The first block had two Sapling outputs. Selection deliberately sought a change in that public tree. No wallet, transaction identifier or viewing key was queried.
+
+The browser checks heights, previous hashes, tree count deltas and cross-provider agreement, then runs the synthetic buyer check using the captured start height and two **historical replay** tips. The ninth block leaves the test claim pending. The tenth permits the amount check. Changing a previous hash on **both** copies still stops the calculation. An incorrect amount fails even with ten linked blocks. The Noir Wallet SDK provider remains local.
+
+These records are server summaries. The hash links do not independently validate consensus, decrypt an output or establish ownership. The buyer, memo, scan and payment are synthetic and the sample was never tied to either observed output. No refund was sent.
+
+Run `npm run verify:case` offline or `node scripts/compact-testnet.mjs --depth --sapling 4775130` to read the same public range again. The latter uses the [lightwallet protocol](https://github.com/zcash/lightwallet-protocol/tree/main/walletrpc) and leaves saved records unchanged. The original collection used `--activity --depth --sapling --record`.

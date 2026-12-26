@@ -7,11 +7,11 @@
   "duration": 135,
   "sourceFrames": 274,
   "verification": {
-    "start": 95,
+    "start": 94.75,
     "end": 114,
-    "measuredClickMs": 160,
-    "text": "Sapling receiver valid · Exact amount matched · At 9/10 → pending.",
-    "second": "Sapling receiver valid · One zatoshi short · Rejected · At 9/10 → pending.",
+    "measuredClickMs": 126,
+    "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
+    "second": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · One zatoshi short · Rejected",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },
   "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",

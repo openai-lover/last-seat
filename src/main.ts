@@ -81,13 +81,18 @@ playback([0,3,6,8,13,18,27,32,37],(i,f)=>{
  elem('main').className=(assigned?'issued ':'')+(disputed?'short':paid?'paid':'')
 },'Replay last seat')
 
-amount.oninput=()=>{verdict.textContent=''}
+amount.oninput=()=>{
+ delete verdict.dataset.state
+ verdict.textContent=''
+ verdict.removeAttribute('data-error')
+}
 amount.onkeydown=e=>{if(e.key==='Enter')verify.click()}
 verify.onclick=async()=>{
  verify.disabled=true
  amount.readOnly=true
  verdict.textContent=''
  verdict.removeAttribute('data-error')
+ verdict.dataset.state='checking'
  const input=amount.value
  try{
   const {runTrial}=await import('./adapter/trial.ts')
@@ -95,9 +100,11 @@ verify.onclick=async()=>{
   if(amount.value!==input)return
   const decision=result.decision==='verified'?'Exact amount matched':input===short?'One zatoshi short · Rejected':'Amount rejected'
   if(result.decision!=='verified')verdict.setAttribute('data-error','')
-  verdict.textContent=result.receiver+' receiver valid · '+decision+' · At 9/10 → pending.'
+  verdict.textContent=result.depth.sources+' sources agree on '+result.depth.blocks+' blocks · Broken link rejected · 9/10 pending · '+decision
+  verdict.dataset.state='measured'
  }catch{
   verdict.setAttribute('data-error','')
+  verdict.dataset.state='inconclusive'
   verdict.textContent='Check incomplete. No wallet receipt confirmed.'
  }finally{
   verify.disabled=false

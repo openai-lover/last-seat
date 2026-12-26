@@ -1,28 +1,28 @@
 {
-  "previousRevision": "534f932876cdc3aa6ff87f73e948ed0489986e9f",
+  "previousRevision": "d48344291ed0e6f16d487f0e658ffed7c00c49f3",
   "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 13,
+  "tests": 15,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "51f28e2a25cc1cb62d466b979f4c8ed1a03ebd02156a89d530bc4c5e8aa47e25",
-    "media/pitch.mp4": "27ce0821613aac37d3622686c3cd171f29bc2188214030a06825a18d278e11ec",
-    "media/captions.en.srt": "8f74808305eeb0ff098443dd252b924f547235c8471a92a3969fe935a80d9487",
-    "media/thumbnail.png": "27debf13b0027abaee377528d95e930f8f483dc69f0534cca37021b5bca0cbce"
+    "deployments/web.tar.gz": "5811548bc644c14270cd51ecd939d24af8d9a61733bed3ba6c52f81a5c2edd82",
+    "media/pitch.mp4": "6f31ab3c3671a303b93210bf52b3c6f520645e1271249910720221f68c391974",
+    "media/captions.en.srt": "b13009f006705dfa6d052a702898deb9d51e54b0ba542c3d3aeb1bc928b4ada6",
+    "media/thumbnail.png": "c9300354f4b5d22b360ef7163f76f93527894eed039270f6f89253f88064f8bc"
   },
   "assets": {
-    "assets/index-B-m2bqUD.js": "b9eba3e1d5d19e164f5bbe02da5dcfc48ae89c1631f95168c7c96a914b0040a6",
     "assets/index-BdQYl26Z.css": "a679887977ac4aa80fbecd8e63a88eb86207d69e18ef5429996998ab9b59dc1f",
-    "assets/trial-D0VBdpP7.js": "65c8093a559083898b06fea5badcb2e62901daa34e4d3a72cb531b6f2ade0981",
+    "assets/index-b4J5AumP.js": "27600fa8e90c99ed9954a8e05eb81d11de37d5821db9eec0a7a59f84ffe3c20d",
+    "assets/trial-BfFwI_K0.js": "4a3a9b873909ac9c5abf71b03f1a5cf1deeefbe82d6e080d9da52b04afb4720e",
     "assets/zaddr_wasm_parser_bg-RumJmPnq.wasm": "d07d0695dffc137c4fe43b55554491939c015ccf4a47d12925ead7f1d2448c1a",
-    "index.html": "cbfc1af8141874a82b22aae23d28b2e4d6c13818c48d742458cc02ad1eac4fc1"
+    "index.html": "c743cf3f07eb1ab5f0b6e2c6087f5c5b674e5883315b29736affb82900090510"
   },
   "duration": 135,
   "verification": {
-    "start": 95,
+    "start": 94.75,
     "end": 114,
-    "measuredClickMs": 160,
-    "text": "Sapling receiver valid · Exact amount matched · At 9/10 → pending.",
-    "second": "Sapling receiver valid · One zatoshi short · Rejected · At 9/10 → pending.",
+    "measuredClickMs": 126,
+    "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
+    "second": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · One zatoshi short · Rejected",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   }
 }

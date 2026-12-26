@@ -150,19 +150,19 @@
       "A lost reply leaves the broadcast uncertain after a restart."
     ],
     [
-      95.16,
-      101.74,
-      "The Noir Wallet SDK recorded local requests without broadcasting funds."
+      95.12,
+      101.45,
+      "Two servers agreed on ten linked blocks from the Zcash test network."
     ],
     [
-      102.16,
-      107.74,
-      "Now reduce the simulated wallet output by just one zatoshi."
+      101.72,
+      107.25,
+      "Now reduce our simulated refund by one zatoshi."
     ],
     [
-      108.16,
-      113.74,
-      "A still has an open claim, while B keeps the ticket."
+      107.52,
+      113.85,
+      "The claim stays open. This test never sent money to a wallet."
     ],
     [
       114.16,
@@ -189,7 +189,9 @@
   "checks": [
     2,
     92,
+    98,
     104,
+    111,
     118,
     134
   ],
@@ -200,7 +202,7 @@
   "replayHz": 2,
   "website": "last-seat-kyuminkim.vercel.app",
   "verification": [
-    95,
+    94.75,
     114,
     "Exact amount matched"
   ]

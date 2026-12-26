@@ -36,11 +36,11 @@
 
 00:01:29  A lost reply leaves the broadcast uncertain after a restart.
 
-00:01:35  The Noir Wallet SDK recorded local requests without broadcasting funds.
+00:01:35  Two servers agreed on ten linked blocks from the Zcash test network.
 
-00:01:42  Now reduce the simulated wallet output by just one zatoshi.
+00:01:41  Now reduce our simulated refund by one zatoshi.
 
-00:01:48  A still has an open claim, while B keeps the ticket.
+00:01:47  The claim stays open. This test never sent money to a wallet.
 
 00:01:54  Restore the full amount and the simulated output matches again.
 
