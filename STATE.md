@@ -2,7 +2,7 @@
 
 2026-12-25 UTC · Shielded Labs × NoirWallet · KYUMIN KIM
 
-[Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136420712273662220) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+[Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136671282091683843) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 

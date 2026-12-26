@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/last-seat
 
 App website URL — https://last-seat-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136420712273662220
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136671282091683843
 
 Video pitch URL — https://last-seat-kyuminkim.vercel.app/pitch.mp4
 
