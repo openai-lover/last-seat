@@ -1,6 +1,40 @@
 # Last Seat
 
-## Current browser check
+## Two testnets, two different checks
+
+Select **Check both testnets** to inspect a saved BNB Smart Chain timeline and a redacted Zcash wallet report. Select **Remove issue event** to see a copy fail the check. Restoring that event leaves the original evidence unchanged. The browser reads no private receipt and contacts no wallet.
+
+### Public ticket
+
+The [first reservation](https://testnet.bscscan.com/tx/0xf522db32121eb4abb63bf3380ecbdfcd86a73e30876888eaf14fecd43e2a6c6a) was mined at BSC testnet block 150720828. At [block 150721114](https://testnet.bscscan.com/tx/0xc945f94f600e026d04a78461220dafa2666910702d38b028a8737b4db75a7ad7), 128 seconds had elapsed. The 30-second hold and the original 90-second grace period had both ended. [Seat.sol](contracts/Seat.sol) cleared generation one, reserved generation two and emitted one issue event. [The testnet wrapper](contracts/LastSeatDemo.sol) opened a mock refund obligation for generation one. The two transactions used 1,044,278 and 107,691 gas respectively. Neither carried native value.
+
+The operator controls both desks and supplies the simulated scan clearance and payment reports. Issuance is a real contract state change on testnet. It does not establish who paid, whether the original scan was complete or whether any Zcash refund arrived. The obligation stays open in the contract.
+
+The [read-only verifier](scripts/link.mjs) recompiles the contracts, checks the deployment input, three deployed bytecodes, chain 97, canonical block references, transaction details, both receipts, five logs and the current seat state. [Saved BSC evidence](evidence/seat-public.json) includes the number of confirmations at capture. A fresh read can return a later head.
+
+```sh
+node --test tests/link.test.mjs tests/trace.test.ts
+node scripts/link.mjs verify 0xf522db32121eb4abb63bf3380ecbdfcd86a73e30876888eaf14fecd43e2a6c6a 0xc945f94f600e026d04a78461220dafa2666910702d38b028a8737b4db75a7ad7
+```
+
+The first command uses only local fixtures and an ephemeral VM. The second uses unsigned public BSC testnet reads. A missing receipt, inconsistent result or unavailable RPC leaves the check unresolved. Independent readers can supply a raw JSON-RPC result function to `verifyPublic`.
+
+### Private receipt
+
+The [offline comparison](scripts/link-refund.mjs) pins the public deployment input by its full hash. It recomputes the original commitment with standard ABI encoding and Keccak-256 from a private local opening, a random 32-byte salt, an order reference and the approved quantity. The private memo carries the commitment and quantity. The check also compares the expected network, transaction, shielded pool, output index, recipient, amount, memo, scan height and confirmation depth. A receipt below ten confirmations cannot pass the depth requirement.
+
+Only [the redacted result](evidence/refund-binding.json) belongs in the browser. A private operator can run `node scripts/link-refund.mjs` offline with an object containing `opening`, `deploymentInput`, `expected` and `observed` on standard input. No account key belongs in this comparison. The script compares supplied fields and cannot independently authenticate a wallet scan. The public cannot derive the private output from a summary. Revealing the memo would expose the reference that joins both records, and timing can still correlate activity.
+
+The separate Ironwood field comparison uses the buyer-side scan. The Noir SDK rehearsal still uses its own inert provider and Sapling or Orchard receiver checks. It did not scan Ironwood or sign a transaction. The historical two-provider compact-block example is a depth control unrelated to that wallet's transaction.
+
+### Recorded outcome
+
+The [redacted Rust scanner report](evidence/zcash-trial/evidence.json) covers one actual shielded testnet refund. A single test operator controlled both wallets. Two testnet data providers agreed on the checked blocks and trees. The buyer observed one matching output. The control wallet found zero. A nine-block prefix of the transaction history was rescanned and remained pending. Ten linked blocks satisfied the app's depth requirement. A separate altered copy one zatoshi short was rejected. The underlying transaction, addresses, memo and wallet material are deliberately withheld. [Reproduction with separate test wallets](evidence/zcash-trial/README.md).
+
+The English walkthrough below covers the prior simulated case. Use **Check both testnets** to see the newer evidence.
+
+
+## Earlier Noir browser check
 
 Run Noir check compares two saved Zcash testnet sources across 10 linked blocks. Nine confirmations leave the sample pending. Break the chain or subtract one zatoshi to see the refund stay open. The Noir Wallet SDK uses a local provider. The ticket and refund are simulated. No shielded transfer or wallet scan was performed.
 
@@ -12,7 +46,7 @@ Run Noir check compares two saved Zcash testnet sources across 10 linked blocks.
 
 [Interactive demo](https://last-seat-kyuminkim.vercel.app/) · [English pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/last-seat/blob/c5d87ffb5b0579e0304b726a03dd3221cb6d754f/src/adapter/noir.ts) · [Release checks](deployments/release.json)
 
-**One seat. One protected refund.** A paid after the final reservation expired. Can the merchant demonstrate the refund in A’s own wallet? This is a **synthetic ZEC rehearsal with real local Solidity execution**. No funds were broadcast. A live shielded payment and a BSC deployment are still missing.
+**One seat. One protected refund.** A paid after the final reservation expired. Can the merchant demonstrate the refund in A’s own wallet? This is a **synthetic ZEC rehearsal with real local Solidity execution**. No funds were broadcast. The separate testnet trial above adds a deployed seat and a shielded refund to this earlier simulation.
 
 [Link status](submission/links.json) · [Noir SDK harness](src/adapter/noir.ts) · [Seat contract](contracts/Seat.sol) · [Restart evidence](evidence/restart-test.md)
 

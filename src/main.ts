@@ -1,5 +1,6 @@
 import './common.css'
 import './style.css'
+import './trace.css'
 import {getNoirWallet} from '@noir-wallet/sdk'
 import {elem,playback} from './replay/player.ts'
 import vm from '../evidence/seat.json'
@@ -33,18 +34,18 @@ const refund=()=>`<h2>Buyer A’s output</h2>
 <tr><td>${show.units.toLocaleString('en-US')} zatoshi</td><td>${compare(exact).status}</td></tr>
 <tr><td>${(show.units-1n).toLocaleString('en-US')} zatoshi</td><td>${compare(short).status}</td></tr>
 <tr><td>Exact amount at 9/10</td><td>${compare(exact,9).status}</td></tr>
-<tr><td>Live wallet receipt</td><td>Unverified</td></tr></table>
+<tr><td>This illustration</td><td>Synthetic</td></tr></table>
 <p>The buyer checks network, transaction, shielded pool, output index, return reference, address, net amount and ten confirmations. The merchant covers fees.</p>
 <small>After 24 hours, escalate a missing refund to the organizer with the order’s single-use claim. The organizer cannot force a payment.</small>`
 const seat=`<h2>The only ticket</h2><p>Local Solidity execution · EthereumJS VM</p>
 <table>${vm.events.map((event,i)=>'<tr><td>'+['Buyer A','Observer','Buyer B','Buyer B'][i]+'</td><td>'+event+'</td></tr>').join('')}</table>
 <p>Only the current reservation can be issued. The old generation, second seller collision and repeated issue reverted. The merchant observer must clear the earlier scan after the grace period.</p>
-<small>No BSC testnet deployment. This contract records seat rights, and relies on an observer for the Zcash side.</small>`
+<small>The separate testnet rehearsal uses this same seat contract. The observer reports scan clearance and payment timing.</small>`
 const all=()=>`<h2>What was tested?</h2>
 <p>Six notification orders, with one SQLite restart per run. The merchant persisted each obligation before the simulated dispatch.</p>
 <table><tr><th>Order</th><th>Ticket</th><th>Return due</th><th>Retries</th></tr>
 ${experiment.results.map(r=>'<tr><td>'+r.sequence+'</td><td>'+r.admissions+'</td><td>'+r.obligations+'</td><td>'+r.extra+'</td></tr>').join('')}</table>
-<p>Noir Wallet 2.2.1 used a local recording provider. No transaction left this device. A broadcast with a lost reply stays open for reconciliation.</p>
+<p>Noir Wallet 2.2.1 used a local recording provider. The local Noir trial sent no transaction. A broadcast with a lost reply stays open for reconciliation.</p>
 <small>Provider detected here: ${getNoirWallet()?'yes':'no'}. No wallet connection requested.<br>Local run ${experiment.observed}</small>`
 elem('[data-refund]').addEventListener('click',()=>elem('#proof').innerHTML=refund())
 for(const [selector,view] of [['[data-all]',all],['[data-seat]',()=>seat]] as const)elem(selector).onclick=()=>{elem('[data-refund]').click();elem('#proof').innerHTML=view()}
@@ -109,5 +110,23 @@ verify.onclick=async()=>{
  }finally{
   verify.disabled=false
   amount.readOnly=false
+ }
+}
+
+const proofDialog=document.querySelector('dialog')!
+proofDialog.addEventListener('close',()=>proofDialog.removeAttribute('data-tracing'))
+elem('[data-testnets]').onclick=async()=>{
+ if(elem('[data-run]').textContent==='Pause')elem('[data-run]').click()
+ const target=elem('#proof')
+ proofDialog.setAttribute('data-tracing','')
+ target.textContent='Checking the saved testnet records…'
+ proofDialog.showModal()
+ try{
+  const {tracePanel}=await import('./trace.ts')
+  if(proofDialog.open&&proofDialog.hasAttribute('data-tracing'))tracePanel(target)
+ }catch{
+  if(proofDialog.open&&proofDialog.hasAttribute('data-tracing')){
+   target.innerHTML='<p role="status" data-testnets-result data-state="inconclusive">Testnet records incomplete. No ticket or refund confirmed by this check.</p>'
+  }
  }
 }

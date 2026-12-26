@@ -1,0 +1,23 @@
+{
+  "network": "zcash-testnet",
+  "status": "matched",
+  "minimumDepth": 10,
+  "scope": "Local comparison of supplied wallet fields. No public proof of receipt or settlement.",
+  "pool": "ironwood",
+  "orderMatched": true,
+  "amountMatched": true,
+  "memoMatched": true,
+  "scanComplete": true,
+  "depthMet": true,
+  "deploymentMatched": true,
+  "depth": 10,
+  "controls": {
+    "oneUnitShort": "rejected",
+    "wrongMemo": "rejected",
+    "wrongPool": "rejected",
+    "wrongIndex": "rejected",
+    "reorg": "rejected",
+    "missingReference": "rejected"
+  },
+  "checked": "2026-12-26T11:53:42.913Z"
+}

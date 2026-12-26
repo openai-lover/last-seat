@@ -12,7 +12,7 @@
     "preview": "vite preview --host localhost",
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
-    "test": "node --test tests/*.test.ts",
+    "test": "node --test tests/*.test.ts tests/link.test.mjs evidence/zcash-trial/check.test.mjs",
     "verify:case": "npm run verify:records && node scripts/verify.ts",
     "verify:records": "node scripts/check-records.mjs && node scripts/noir-boundary.mjs",
     "verify:public": "node scripts/testnet-seat.mjs && node scripts/compact-testnet.mjs 4774088"

@@ -1,0 +1,72 @@
+{
+  "scope": "Persistent BSC testnet rehearsal. The operator simulates scan clearance and both payment reports. No Zcash receipt, transfer or refund is established.",
+  "chainId": 97,
+  "wrapper": "0x6f8A3aFc06CEfc80C9F222cc3b9b49302832A380",
+  "seatContract": "0xA2955586A124E3EaCdF3EB4c659826Bad34A0028",
+  "desk": "0x69f9C9B5F4dea0a9F0cd90Ec4A3885828b390bd9",
+  "compiler": "0.9.0+commit.e1c1dafd.Emscripten.clang",
+  "sourceHashes": {
+    "Seat.sol": "0x8b22ca6df71bf2c8f4bbd680b791fe74642c754d4083c949829acfc2476c877e",
+    "LastSeatDemo.sol": "0xd6dd74f860c855db15ae3f36c181d1aefa2cb82ab14aa22b7be4882665fb0eb7"
+  },
+  "runtimeHashes": {
+    "demo": "0x8572ec205e4e4b9f1f38a27ea2ca2cdd2fd4c8c127affa739fd15207e832a67b",
+    "book": "0x624c997e5137edffc9df603d5f886300b3b170cec0dff7a1668039ee5fe2716d",
+    "desk": "0xbf54c0ca2c7a8f4cac1b0ed8b839d70f74009e14587285939c430c43e402b3cf"
+  },
+  "deploy": {
+    "hash": "0xf522db32121eb4abb63bf3380ecbdfcd86a73e30876888eaf14fecd43e2a6c6a",
+    "height": 150720828,
+    "blockHash": "0xe7d438e430f12e01f9b120216f2baef77ec14de54ff61033b7d42e4db4c00c81",
+    "time": 1798285398,
+    "gasUsed": 1044278,
+    "events": [
+      {
+        "event": "Reserved",
+        "generation": 1,
+        "index": 10
+      }
+    ]
+  },
+  "readyAt": 1798285519,
+  "reassign": {
+    "hash": "0xc945f94f600e026d04a78461220dafa2666910702d38b028a8737b4db75a7ad7",
+    "height": 150721114,
+    "blockHash": "0x28cf6049314f719087d1f0fb29e8c6f2876067ef81a8fb68057bd9054286179e",
+    "time": 1798285526,
+    "gasUsed": 107691,
+    "events": [
+      {
+        "event": "ScanCleared",
+        "generation": 1,
+        "index": 0
+      },
+      {
+        "event": "Reserved",
+        "generation": 2,
+        "index": 1
+      },
+      {
+        "event": "Issued",
+        "generation": 2,
+        "index": 2
+      },
+      {
+        "event": "MockRefundOpened",
+        "generation": 1,
+        "index": 3
+      }
+    ]
+  },
+  "observedBlock": 150721134,
+  "observedHash": "0xd7717870e9efdd69343c5ca922e128f708df5f2856791b170cf091429d3a439e",
+  "confirmations": 21,
+  "state": {
+    "generation": 2,
+    "deadline": 1798285646,
+    "graceEnd": 1798285736,
+    "issued": true,
+    "mockRefundDue": true
+  },
+  "issuedEvents": 1
+}

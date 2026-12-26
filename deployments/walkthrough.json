@@ -1,20 +1,21 @@
 {
-  "previousRevision": "d48344291ed0e6f16d487f0e658ffed7c00c49f3",
-  "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 15,
+  "previousRevision": "f8afd4c853199f3acb47dd307568a705f4eb1ebd",
+  "scope": "The site archive includes additional opt-in trials. The movie and captured playback document the preceding version. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "tests": 36,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "5811548bc644c14270cd51ecd939d24af8d9a61733bed3ba6c52f81a5c2edd82",
+    "deployments/web.tar.gz": "5fe1194b7ab6fe34383bd25c1ee2f7e4e4e345ffc7c92074e716ae72f9c55548",
     "media/pitch.mp4": "6f31ab3c3671a303b93210bf52b3c6f520645e1271249910720221f68c391974",
     "media/captions.en.srt": "b13009f006705dfa6d052a702898deb9d51e54b0ba542c3d3aeb1bc928b4ada6",
     "media/thumbnail.png": "c9300354f4b5d22b360ef7163f76f93527894eed039270f6f89253f88064f8bc"
   },
   "assets": {
-    "assets/index-BdQYl26Z.css": "a679887977ac4aa80fbecd8e63a88eb86207d69e18ef5429996998ab9b59dc1f",
-    "assets/index-b4J5AumP.js": "27600fa8e90c99ed9954a8e05eb81d11de37d5821db9eec0a7a59f84ffe3c20d",
-    "assets/trial-BfFwI_K0.js": "4a3a9b873909ac9c5abf71b03f1a5cf1deeefbe82d6e080d9da52b04afb4720e",
+    "assets/index-2Vol1cxu.css": "ddd5e18009dea2c1e0caf375336e000ee1de7770fb1eefe4de84f2b84b9f3221",
+    "assets/index-CheOvZlE.js": "a39f23ff4a1c9605d1208600df600886e29a85a59bceb16a4fb10655b47b7c87",
+    "assets/trace-RljWtkbh.js": "0d31acfdb74ea802d757a781e5b1e4050d4212bd70b416f54d37e2e4ba2a3a47",
+    "assets/trial-BuWZY4rr.js": "e848412fec7baa8d4d32258c89b66a73d79955c56bf8a7b77ed95ca9fcaf6aaa",
     "assets/zaddr_wasm_parser_bg-RumJmPnq.wasm": "d07d0695dffc137c4fe43b55554491939c015ccf4a47d12925ead7f1d2448c1a",
-    "index.html": "c743cf3f07eb1ab5f0b6e2c6087f5c5b674e5883315b29736affb82900090510"
+    "index.html": "43a12c59b8081efa027d65e6adbfa51df880a0aa6fb8ea2e96a8dcc1a390b24b"
   },
   "duration": 135,
   "verification": {

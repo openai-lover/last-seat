@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "scope": "One shielded refund between two fresh accounts controlled by the test operator. The late-payment trigger and seat scenario were simulated.",
+  "environment": "Zcash public testnet",
+  "dateUTC": "2026-12-26",
+  "realMoneyUsed": false,
+  "networkAsset": "TAZ",
+  "faucet": "Valar testnet faucet",
+  "libraries": {
+    "zcash_client_backend": "0.26.0",
+    "zcash_primitives": "0.32.1",
+    "orchard": "0.17.0"
+  },
+  "providers": [
+    "testnet.lwd.zfnd.org",
+    "testnet.zec.rocks"
+  ],
+  "funding": {
+    "walletDecrypted": true,
+    "scanAndTreeMatch": true
+  },
+  "refund": {
+    "status": "verified",
+    "shieldedPool": "Ironwood",
+    "broadcastAccepted": true,
+    "oneIndependentRecipientOutput": true,
+    "transparentBundle": false,
+    "signedBytesEqualMinedBytes": true,
+    "outputIndexMatched": true,
+    "netAmountMatched": true,
+    "orderCommitmentInsideShieldedMemo": true,
+    "receiverMatched": true,
+    "unrelatedWalletMatches": 0,
+    "compactScanMatchesFullDecryption": true,
+    "notePositionAndWitnessVerified": true,
+    "blockAndTreeAgreement": true,
+    "initialObservedDepth": 2,
+    "initialState": "pending",
+    "nineBlockReplay": {
+      "historicalPrefix": true,
+      "blocksScanned": 9,
+      "separateTreeCheck": true,
+      "status": "pending"
+    },
+    "blocksChecked": 10,
+    "windowLimit": 10,
+    "requiredDepth": 10
+  },
+  "controls": {
+    "scope": "Local changes to a copy of the observed receipt. No other payment was made.",
+    "results": {
+      "oneZatoshiShort": "rejected",
+      "differentOrderMemo": "rejected",
+      "differentReceiver": "rejected",
+      "wrongPool": "rejected",
+      "wrongIndex": "rejected",
+      "wrongNetwork": "rejected",
+      "nineConfirmations": "pending",
+      "incompleteScan": "pending",
+      "reorgFlag": "pending"
+    }
+  },
+  "limitations": [
+    "Private observations were redacted. This summary does not expose a publicly verifiable payment proof.",
+    "Two lightwallet servers supplied the data. The bounded scan checks links and the note tree without full-node consensus validation.",
+    "The receipt is matched locally. No cross-chain atomic settlement, independent user observation, or Noir Wallet service is claimed."
+  ]
+}
