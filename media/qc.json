@@ -15,23 +15,26 @@
   "duration": 135,
   "frameCount": 4050,
   "frameRate": "30/1",
-  "sizeBytes": 3715665,
+  "sizeBytes": 6670269,
   "video": "h264",
   "pixelFormat": "yuv420p",
   "resolution": [
     1920,
     1080
   ],
-  "audio": "Silent captioned edition",
+  "audio": {
+    "codec": "aac",
+    "duration": "135.000000",
+    "peak": "-5.3 dB",
+    "silentIntervals": []
+  },
   "blackIntervals": [],
   "cues": 25,
   "reviewFrames": [
-    "review/003s.jpg",
-    "review/020s.jpg",
-    "review/041s.jpg",
-    "review/057s.jpg",
-    "review/090s.jpg",
-    "review/107s.jpg",
+    "review/002s.jpg",
+    "review/092s.jpg",
+    "review/104s.jpg",
+    "review/118s.jpg",
     "review/134s.jpg"
   ],
   "scope": "Full stream decode, timestamp and format checks. Inspect review frames for content and caption alignment."

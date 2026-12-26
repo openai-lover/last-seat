@@ -1,5 +1,13 @@
 # Last Seat
 
+## Judge walkthrough · 26 December 2026
+
+Run Noir check parses a test receiver and compares a refund amount you can edit. Subtract one zatoshi to keep the refund open. The Noir Wallet SDK uses a local provider. Seats and reservation history vary in the tests. The BSC and Zcash reads are separate. No live ZEC transfer or wallet receipt.
+
+[Open the interactive check](https://last-seat-kyuminkim.vercel.app/) · [Watch the new pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
+
+## Previous submission record
+
 ## HackQuest entry fields
 
 BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC

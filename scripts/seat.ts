@@ -1,3 +1,4 @@
+import {show} from '../fixtures/scenario.ts'
 import {createVM} from '@ethereumjs/vm'
 import {createBlock} from '@ethereumjs/block'
 import {createAddressFromString} from '@ethereumjs/util'
@@ -18,7 +19,7 @@ export async function seat(){
  const to=deployed.createdAddress
  if(!to||deployed.execResult.exceptionError)throw Error('Local deployment failed')
  const events:string[]=[],calls:{method:string;time:number;ok:boolean}[]=[]
- const key=id('show/1/seat/F12'), a=id('synthetic A'), b=id('synthetic B')
+ const key=id('show/1/seat/'+show.seat), a=id('synthetic A'), b=id('synthetic B')
  async function call(caller:typeof one,time:number,method:string,args:(number|string)[],expect:boolean){
   const block=createBlock({header:{timestamp:BigInt(time)}},{common:vm.common})
   const {execResult:r}=await vm.evm.runCall({caller,to,block,data:getBytes(api.encodeFunctionData(method,[key,...args])),gasLimit:2000000n})
@@ -44,6 +45,7 @@ export async function seat(){
  await call(observer,342,'issue',[2,b,325],false)
  await call(one,500,'reserve',[2,a,600],false)
  const state=api.decodeFunctionResult('seats',await call(one,500,'seats',[],true))
- if(!state[4]||state[3]!==b||events.filter(e=>e.startsWith('Issued')).length!==1)throw Error('Invalid final seat')
- return {environment:'Local EthereumJS VM, simulated timestamps, no BSC deployment',compiler:solc.version(),sourceId:id(source),generation:Number(state[0]),owner:'B',count:1,events,calls}
+ const owner=state[3]===b?'B':state[3]===a?'A':'unassigned', count=events.filter(e=>e.startsWith('Issued')).length
+ if(!state[4]||owner!=='B'||count!==1)throw Error('Invalid final seat')
+ return {environment:'Local EthereumJS VM, simulated timestamps, no BSC deployment',compiler:solc.version(),sourceId:id(source),generation:Number(state[0]),owner,count,events,calls}
 }
