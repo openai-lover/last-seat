@@ -20,20 +20,20 @@ export function tracePanel(target:HTMLElement){
  const label=pool==='ironwood'?'Ironwood':pool==='sapling'?'Sapling':'Orchard'
  const note=wallet==='matched'?label+' output matched':wallet==='observed'?label+' output seen · Waiting for depth':wallet==='pending'?'Wallet receipt pending':'No verified wallet receipt'
  const scope=wallet==='matched'?
-  'One buyer output matched the order, memo and net amount. Both test wallets belong to the operator. Only the private scanner can see the note.':
+  'The private scan matched the order, memo and net amount once. The operator owns both test wallets.':
   wallet==='observed'?'The private wallet report matched the order, memo and amount. Fewer than ten confirmations leave the refund open.':
   'The buyer still needs a matching shielded note. A public issue event cannot confirm a private refund.'
  target.innerHTML=`<section class="trace" aria-labelledby="trace-title">
   <h2 id="trace-title">Ticket and refund</h2>
   <div class="roll">
    <div class="bsc">
-    <p class="ledger-title">BNB Smart Chain testnet</p>
-    <ol>
+    <p class="ledger-title"><span data-issue-title>BSC testnet · One ticket for Ben (B)</span></p>
+    <details><summary>See the seat history</summary><ol>
      <li><strong>A reserved</strong>${line(summary.reserved,summary.first)}</li>
      <li><strong>Hold expired</strong><span>30 s + 90 s grace</span></li>
      <li><strong>B got one ticket</strong>${line(summary.issued,summary.second)}</li>
     </ol>
-    <p class="timing">Reassigned after ${summary.elapsed} seconds. The late payment and scan clearance were simulated. BSC does not settle the refund.</p>
+    <p class="timing">Reassigned after ${summary.elapsed} seconds. The late payment and scan clearance were simulated. BSC does not settle the refund.</p></details>
    </div>
    <div class="zec">
     <div class="ledger-title">Zcash testnet</div>
@@ -45,7 +45,7 @@ export function tracePanel(target:HTMLElement){
   <div class="proof-action"><div role="status" data-testnets-result data-state="measured">Saved records checked · One issue event</div>
     <button data-remove-issue aria-pressed="false">Remove issue event</button>
   </div>
-  <p class="privacy">Public BSC events and a redacted Rust wallet observation. No private receipt is sent to this browser.</p>
+  <p class="privacy">Saved BSC events and a redacted Zcash testnet scan. The late payment was simulated.</p>
  </section>`
  const result=target.querySelector<HTMLElement>('[data-testnets-result]')!
  const button=target.querySelector<HTMLButtonElement>('[data-remove-issue]')!
@@ -55,6 +55,7 @@ export function tracePanel(target:HTMLElement){
   if(remove)changed.reassign.events=changed.reassign.events.filter(e=>e.event!=='Issued')
   let accepted=false
   try{checkTimeline(changed);accepted=true}catch{/* altered timeline is incomplete */}
+  target.querySelector<HTMLElement>('[data-issue-title]')!.textContent=accepted?'BSC testnet · One ticket for Ben (B)':'Test copy · Missing ticket event'
   result.dataset.state=accepted?'measured':'rejected'
   result.textContent=accepted?'Saved records checked · One issue event':'Test copy rejected · No issue event'
   button.textContent=remove?'Restore issue event':'Remove issue event'

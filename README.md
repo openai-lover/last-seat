@@ -2,9 +2,10 @@
 
 ## Interactive edition
 
-Follow seat F12 as the hold expires. Check both testnets opens the saved issuance evidence and a redacted wallet report. The seating scene is simulated.
+Follow seat F12 from the expired hold to the refund check. Check both testnets distinguishes issuance from a redacted recipient wallet observation. The seats and payment story are simulated.
 
 [Open the updated app](https://last-seat-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 
 [Try the demo](https://last-seat-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
 

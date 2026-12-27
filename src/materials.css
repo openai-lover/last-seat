@@ -1,0 +1,7 @@
+/* Keep house lights off the seating diagram and copy. */
+body{background-color:#130a17;background-image:radial-gradient(ellipse at 50% 29%,#70233752,#200b1b22 50%,#0f071030 88%),url('/venue.webp');background-position:50% 0;background-size:100% 100%,100% 100%;background-repeat:no-repeat}
+body:before,body:after{opacity:.6;pointer-events:none}
+header strong,header span,.hero h1{ text-shadow:0 2px 16px #170715}
+header [data-testnets]{background:#201523ba}
+@media(max-width:770px){body{background-size:100% 100%,119% 100%;background-position:50% top}}
+@media(max-width:520px){body{background-size:100% 100%,111% 94%;background-image:linear-gradient(#180d1a40 0,#180d1a42 66%,#130a17 94%),url('/venue.webp')}}

@@ -1,21 +1,22 @@
 {
-  "previousRevision": "d497efb677c9db6dee52d63c37d7c1a987f2c0cd",
-  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "4f2faa8723f0a01a4912c32e2d200f9290a57c38",
+  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 36,
   "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "e3c3fc407f20b6b262b5564f88e305caa6b3abfd440345dd763daf3a2aa0643b",
+    "deployments/web.tar.gz": "350a47b487763eac505ee9d64d14088b17e10ee6b5f1dd08acefa4c3c48e74c8",
     "media/pitch.mp4": "c8d5a38cfd71dab72403d46c2ed0ec0c535cb1d1e4d1fec7d80f7b574a132417",
     "media/captions.en.srt": "6165f6023b5f4f07a6d0dee8c4420c77081836a82682cbf32b37423a6002ad1b",
     "media/thumbnail.png": "dcfdd28ca2e7b2c31e99f9853105b2ddc8dee5bb12bfcb58e8f4f08acee6abab"
   },
   "assets": {
-    "assets/index-Bu3FSC4F.js": "b9db859e599ab2bde80d35e3dd99aba3fea65b9d8887d2eb856f47f377cf0821",
-    "assets/index-DAT3ohdA.css": "abe916a3070a7cf6e53a41a8675540128a2eccaf4388d1456ccd3eb9bccc8834",
-    "assets/trace-RljWtkbh.js": "0d31acfdb74ea802d757a781e5b1e4050d4212bd70b416f54d37e2e4ba2a3a47",
-    "assets/trial-UH3K0DYJ.js": "f0fec3dbedb0a7e1238012ad826b658c33953fdcc58f4051e6bde0cb75ff8455",
+    "assets/index-B1INNx_z.css": "55e87753eb546c240ee1421c9c4ca1c0e59169612ff772987e81a0a948e24aa7",
+    "assets/index-BUFFSPsB.js": "6bfb4320187c733488232f1b658e3f196f288477dc70197cf9abcc994c2cd2d3",
+    "assets/trace-CsZ-BjlO.js": "f94dcc5e275c6eef6adc1cab90a46d57d20bf8a021b69b4c5b3bcb75e3c79310",
+    "assets/trial-kdIrjMfw.js": "643c18dc0b7b514adf3a4161e1b99ea627f27b7a61cb897f6e4effc50d94ff01",
     "assets/zaddr_wasm_parser_bg-RumJmPnq.wasm": "d07d0695dffc137c4fe43b55554491939c015ccf4a47d12925ead7f1d2448c1a",
-    "index.html": "c63d81ab3ce44b031243d113cd87d213df423673cc2671e638d0a6c83ba4c625"
+    "index.html": "bd3669638fbe12de3533213777111cf1cf32bb9210f5c6a631751c703ee55f9e",
+    "venue.webp": "fc396c57c1f889d113b1ceec7120176aabe456d0564d3379fe141089d041c026"
   },
   "duration": 135,
   "verification": {

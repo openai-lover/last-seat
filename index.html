@@ -2,40 +2,55 @@
 
 <header><strong><svg viewBox="0 0 36 30" aria-hidden="true"><path d="M1 3 H35 V11 C28 11 28 19 35 19 V27 H1 V19 C8 19 8 11 1 11Z M24 3V7 M24 11V15 M24 19V23" fill="none" stroke="currentColor" stroke-width="2"/></svg>Last Seat</strong><span>Zcash · BSC</span><button data-testnets>Check both testnets</button></header>
 <main><div class="hero">
-<h1>Who gets the last seat?</h1>
+<h1>Did the refund arrive?</h1>
 <div class="summary" aria-live="polite"><b id="summary"></b><span id="detail"></span></div>
 </div>
 <section class="theatre" aria-label="Seat F12">
 <article class="hall">
- <div class="stage"></div><div id="seats" aria-label="Theater seating map"></div>
+ <div class="stage"></div><div class="beams" aria-hidden="true"></div><div id="seats" aria-label="Theater seating map"></div>
  
 </article>
 
 <div class="bill"><article class="stub refund">
- <h2>Buyer A</h2><small>Shielded ZEC receipt</small>
+ <h2>Ava’s refund</h2><small>Private Zcash payment</small>
  <div class="value"><strong id="refund"></strong><span id="receipt"></span></div>
  <div class="tear"></div>
  <p id="memo"></p>
- <button data-evidence data-refund>Check the refund</button>
+ <button data-evidence data-refund>Refund details</button>
 </article>
 <article class="stub admit">
- <h2>Buyer B</h2><small>Admission ticket</small>
+ <h2>Ben’s ticket</h2><small>Admission</small>
  <div class="value"><strong id="seat-name"></strong><span id="admit"></span></div>
  <div class="tear"></div>
  <p id="generation"></p>
- <button data-seat>Check the seat</button>
+ <button data-seat>Ticket details</button>
 </article>
 </div>
 </section>
-<div class="status"><span>F12</span> · <span id="holder"></span> · <b id="ticket"></b></div>
-<div class="controls"><button data-run></button><button data-next>Next step</button><button data-restart>Restart</button></div>
-<p class="disclosure">Synthetic payments · Separate testnet records</p>
-<aside class="counter">
-<label>Test refund <input type="text" inputmode="numeric" maxlength="16" aria-label="Test refund in zatoshi" autocomplete="off" id="trial-amount"> zatoshi</label>
-<button data-verify-now aria-controls="verdict">Run Noir check</button>
-<div id="verdict"><small>Noir SDK · Saved Zcash testnet blocks · Synthetic refund</small><div data-verify-result role="status"></div><p>Check ten linked blocks, then try changing the refund.</p></div>
-</aside>
-<details data-tools><summary>Evidence &amp; controls</summary><footer><button data-fault>Short by 1 zatoshi</button><button data-all>Inspect evidence</button><a class="watch" href="/pitch.mp4" target="_blank" rel="noopener">Watch the English demo ↗</a></footer></details>
+<div class="status"><span>F12</span> · <span id="holder"></span><b id="ticket"></b></div>
+<div class="controls" data-transport aria-label="Replay controls"><button data-run></button><button data-next>Next step</button><button data-restart aria-label="Start over" title="Start over"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 10a8 8 0 1 1 1.8 7M5 4v6h6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Start over</button></div>
+<p class="disclosure">Simulated payments · Testnet records shown separately</p>
+<div class="auxiliary">
+<button data-verify-now aria-controls="trial">Test a refund with Noir</button>
+<details data-tools><summary>More evidence</summary><footer><button data-fault>Try one zatoshi short</button><button data-all>Inspect evidence</button><a class="watch" href="/pitch.mp4" target="_blank" rel="noopener">Watch the English demo ↗</a></footer></details>
+</div>
 </main>
 <dialog aria-label="Test evidence"><button data-close>Close</button><div id="proof"></div></dialog>
+<dialog id="trial" aria-labelledby="trial-title">
+ <button data-verify-close>Close</button>
+ <small>Noir Wallet SDK · Local test</small>
+ <h2 id="trial-title">Is every last bit there?</h2>
+ <p>Ava needs exactly 1,250,000 zatoshi. Even one missing unit keeps the claim open.</p>
+ <div id="verdict"><strong data-verify-result role="status"></strong><span id="checked-amount"></span></div>
+ <button data-switch></button>
+ <details><summary>Try another amount</summary>
+   <form><label>Refund in zatoshi<input type="text" inputmode="numeric" maxlength="16" aria-label="Test refund in zatoshi" autocomplete="off" id="trial-amount"></label>
+   <button type="submit">Check amount</button></form>
+ </details>
+ <details><summary>What did Noir check?</summary>
+   <p id="trial-depth"></p>
+   <p>The SDK used a local provider. The refund is synthetic. No wallet was connected and no payment was sent.</p>
+ </details>
+ <small>Synthetic refund · Saved Zcash testnet blocks</small>
+</dialog>
 <script type="module" src="/src/main.ts"></script></body></html>
