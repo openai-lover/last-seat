@@ -24,11 +24,11 @@ The public contract commits to a salted order. The shielded memo carries that co
 
 ## Submission history
 
-The original receipt predates the new video. Its address is unchanged. The X link points to the existing submission until a new post is verified.
+On 27 December 2026, HackQuest confirmed the update to the existing entry. Reopening the submission showed the new X link alongside the original repository, app and video URLs. Both track selections remained intact. The video URL serves the new English walkthrough.
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · Updated 2026-12-27 UTC
 
 Project — Last Seat
 
@@ -38,7 +38,7 @@ Codebase URL — https://github.com/openai-lover/last-seat
 
 App website URL — https://last-seat-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136671282091683843
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2137124146601709885
 
 Video pitch URL — https://last-seat-kyuminkim.vercel.app/pitch.mp4
 
