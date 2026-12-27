@@ -20,8 +20,14 @@ for(let row=0;row<7;row++){
  const ring=document.createElement('div')
  ring.className='row'
  for(let n=1;n<=17;n++){
-  const chair=document.createElement('span')
-  if(String.fromCharCode(65+row)+n===show.seat){chair.id='selected-seat';chair.textContent=String(n)}
+  const focusSeat=String.fromCharCode(65+row)+n===show.seat
+  const chair=document.createElement(focusSeat?'button':'span')
+  if(focusSeat){
+   chair.id='selected-seat'
+   chair.textContent=String(n)
+   chair.setAttribute('aria-label','Select F12 and play the ticket replay')
+   chair.onclick=()=>{elem('[data-restart]').click(); elem('[data-run]').click()}
+  }
   if(n===5||n===14)chair.classList.add('aisle')
   chair.classList.add('lift'+Math.abs(9-n))
   ring.append(chair)
@@ -55,6 +61,7 @@ playback([0,3,6,8,13,18,27,32,37],(i,f)=>{
  if(f!==lastFault){
   amount.value=f?short:exact
   lastFault=f
+  delete verdict.dataset.state
   verdict.textContent=''
  }
  const units=f?short:exact, output=compare(units)
@@ -79,6 +86,8 @@ playback([0,3,6,8,13,18,27,32,37],(i,f)=>{
  put('refund',i>=2?fmt(units):'—')
  put('receipt',disputed?'Short by 1 zatoshi':paid?'ZEC matched · fixture':i>=5?'ZEC pending':i>=2?'ZEC overdue':'Awaiting payment')
  put('memo',disputed?'Review required':paid?'1 output · 0 retries':i>=6?'Restart · 0 retries':i>=4?'Return approved':i>=2?'Check order memo':'No output yet')
+ elem('.hall').inert=assigned
+ elem('main').dataset.scene=i<0?'entry':assigned?'bill':'waiting'
  elem('main').className=(assigned?'issued ':'')+(disputed?'short':paid?'paid':'')
 },'Replay last seat')
 
@@ -89,6 +98,7 @@ amount.oninput=()=>{
 }
 amount.onkeydown=e=>{if(e.key==='Enter')verify.click()}
 verify.onclick=async()=>{
+ if(elem('[data-run]').textContent==='Pause')elem('[data-run]').click()
  verify.disabled=true
  amount.readOnly=true
  verdict.textContent=''

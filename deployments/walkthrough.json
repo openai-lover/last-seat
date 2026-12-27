@@ -1,21 +1,21 @@
 {
-  "previousRevision": "5cf3bc3608988d752ad6c34cbfd8c22f54f9fce3",
-  "scope": "The English walkthrough uses the preceding live trial. The new release adds a video link and social metadata to the same testnet checks. Deployment status is checked separately. Prior release records describe the preceding cut.",
+  "previousRevision": "d497efb677c9db6dee52d63c37d7c1a987f2c0cd",
+  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 36,
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "296502ee18228bf2f4555d5f4a7a25db3ff5afb603efcb857186086e2361850f",
+    "deployments/web.tar.gz": "e3c3fc407f20b6b262b5564f88e305caa6b3abfd440345dd763daf3a2aa0643b",
     "media/pitch.mp4": "c8d5a38cfd71dab72403d46c2ed0ec0c535cb1d1e4d1fec7d80f7b574a132417",
     "media/captions.en.srt": "6165f6023b5f4f07a6d0dee8c4420c77081836a82682cbf32b37423a6002ad1b",
     "media/thumbnail.png": "dcfdd28ca2e7b2c31e99f9853105b2ddc8dee5bb12bfcb58e8f4f08acee6abab"
   },
   "assets": {
-    "assets/index-B36zlINW.css": "bb3826198cc11b751e2ab4e739f9aead4ad3a4a36baca347553c9ab7e0546364",
-    "assets/index-cMuPg6jT.js": "2cdd4fc068d3a65334dd1643866b12250833b55aabefd7adf5c5fde9948ccf6b",
+    "assets/index-Bu3FSC4F.js": "b9db859e599ab2bde80d35e3dd99aba3fea65b9d8887d2eb856f47f377cf0821",
+    "assets/index-DAT3ohdA.css": "abe916a3070a7cf6e53a41a8675540128a2eccaf4388d1456ccd3eb9bccc8834",
     "assets/trace-RljWtkbh.js": "0d31acfdb74ea802d757a781e5b1e4050d4212bd70b416f54d37e2e4ba2a3a47",
-    "assets/trial-BxIkcKOR.js": "89f9daf8f677bd3a58811c8e055e0638fc859c1c0d5c1d265a21d59d6d2f130f",
+    "assets/trial-UH3K0DYJ.js": "f0fec3dbedb0a7e1238012ad826b658c33953fdcc58f4051e6bde0cb75ff8455",
     "assets/zaddr_wasm_parser_bg-RumJmPnq.wasm": "d07d0695dffc137c4fe43b55554491939c015ccf4a47d12925ead7f1d2448c1a",
-    "index.html": "1daa2c2d29fbd3c99932c01b1d6223b54461eb62387288d18b69c9b2795eb1ff"
+    "index.html": "c63d81ab3ce44b031243d113cd87d213df423673cc2671e638d0a6c83ba4c625"
   },
   "duration": 135,
   "verification": {
@@ -83,5 +83,15 @@
         "expected": "measured"
       }
     ]
+  },
+  "interfaceChecks": {
+    "environment": "Local production build in Chrome. Public read-only data where applicable.",
+    "viewportWidths": [
+      1440,
+      390,
+      320,
+      1024
+    ],
+    "checked": "First screen, example replay, and desktop verification. No horizontal page overflow observed."
   }
 }
