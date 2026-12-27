@@ -1,5 +1,17 @@
 # SUBMITTED · Last Seat
 
+## Interactive walkthrough
+
+Replay the last seat, try one zatoshi short, then inspect both testnets.
+
+BSC testnet issued one ticket. A Zcash testnet wallet found one shielded Ironwood output matching the refund. Nine confirmations left it pending. Ten met the rule. One operator ran both wallets. The late payment was simulated and the wallet check does not settle the BSC obligation.
+
+[Project](https://www.hackquest.io/ko/projects/Last-Seat) · [Website](https://last-seat-kyuminkim.vercel.app/) · [English video](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X introduction](https://x.com/AlphaGgang/status/2137177079351476635) · [Submission records](submission/links.json)
+
+## Earlier checks
+
+These records describe prior checks and controls. See the [current guide](submission/judge.en.md) for this edition.
+
 Check both testnets opens the public testnet seat timeline and a redacted wallet report. BSC issued once. A separate Rust scanner found one shielded Ironwood testnet refund with the order commitment. Nine confirmations remained pending and ten matched. The late payment was simulated. Both test accounts belong to the operator. No real funds or independent customer were involved.
 
 [Try the demo](https://last-seat-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)

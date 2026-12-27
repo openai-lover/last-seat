@@ -1,57 +1,24 @@
 # Last Seat
 
-## HackQuest update · 26 December 2026
+[HackQuest project](https://www.hackquest.io/ko/projects/Last-Seat) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon) · Shielded Labs × NoirWallet
 
-### Description
+## Introduction
 
-A’s payment is late and B has the last ticket. Can A verify a refund without taking B’s seat? Last Seat pairs public BNB ticket issuance with a private Zcash wallet check for the same order.
+Ava paid too late for the last seat. Can her wallet confirm a private Zcash refund while Ben keeps the only BNB ticket?
 
-### Progress
+## Description
 
-BSC testnet issued one ticket to B. A’s Zcash testnet wallet found one shielded Ironwood refund. Its memo and amount matched the order. The nine-block rescan stayed pending. Ten blocks met the rule. A copy one zatoshi short failed.
+Follow seat F12. The shop reports a refund, but Ava waits for her wallet to match the order and amount. Try a refund one zatoshi short. The claim stays open while Ben keeps the ticket. Check both testnets separates the issuance record from the redacted wallet report.
 
-### Deployment
+## Progress
 
-BSC testnet (97) · LastSeatDemo 0x6f8A3aFc06CEfc80C9F222cc3b9b49302832A380. One operator ran both test wallets. The late payment and scan clearance were simulated. The local refund check leaves the BSC obligation open.
+BSC testnet issued one ticket. A Zcash testnet wallet found one shielded Ironwood output matching the refund. Nine confirmations left it pending. Ten met the rule. One operator ran both wallets. The late payment was simulated and the wallet check does not settle the BSC obligation.
 
-[Seat contract](https://testnet.bscscan.com/address/0xA2955586A124E3EaCdF3EB4c659826Bad34A0028) · [Replacement desk](https://testnet.bscscan.com/address/0x69f9C9B5F4dea0a9F0cd90Ec4A3885828b390bd9) · [Reservation](https://testnet.bscscan.com/tx/0xf522db32121eb4abb63bf3380ecbdfcd86a73e30876888eaf14fecd43e2a6c6a) · [Ticket issuance](https://testnet.bscscan.com/tx/0xc945f94f600e026d04a78461220dafa2666910702d38b028a8737b4db75a7ad7) · [Wallet experiment](../evidence/zcash-trial/README.md) · [Order comparison](../evidence/refund-binding.json)
+## Submitted links
 
-## What judges can check
+- [Source code](https://github.com/openai-lover/last-seat)
+- [Interactive website](https://last-seat-kyuminkim.vercel.app/)
+- [X introduction](https://x.com/AlphaGgang/status/2137177079351476635)
+- [English video](https://last-seat-kyuminkim.vercel.app/pitch.mp4)
 
-Choose **Check both testnets** in the [live app](https://last-seat-kyuminkim.vercel.app/). Remove the issue event from a copy of the saved timeline. The check fails even though the refund report still matches. Restore the event to recover one issue.
-
-The public contract commits to a salted order. The shielded memo carries that commitment and the approved quantity. A local comparison checks the opening, recipient, output and amount. The public report withholds the original receipt, so it cannot independently prove a private payment. The Rust wallet performed the actual testnet scan. The Noir Wallet SDK exercise uses a local provider. No bridge, automatic settlement or real funds were involved.
-
-## Submission history
-
-On 27 December 2026, HackQuest confirmed the update to the existing entry. Reopening the submission showed the new X link alongside the original repository, app and video URLs. Both track selections remained intact. The video URL serves the new English walkthrough.
-
-## HackQuest entry fields
-
-BNB Privacy Hackathon · SUBMITTED · Updated 2026-12-27 UTC
-
-Project — Last Seat
-
-Prize track — Shielded Labs × NoirWallet
-
-Codebase URL — https://github.com/openai-lover/last-seat
-
-App website URL — https://last-seat-kyuminkim.vercel.app/
-
-URL of your X post introducing the product — https://x.com/AlphaGgang/status/2137124146601709885
-
-Video pitch URL — https://last-seat-kyuminkim.vercel.app/pitch.mp4
-
-Custom Track — Shielded Labs × NoirWallet
-
-HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
-
-## Credits
-
-KYUMIN KIM built Last Seat as a solo project with OpenAI Codex assistance for implementation, testing, design and English media. The [original concept](../PREEXISTING.md) predates the code. This round adds persistent BSC issuance, an actual testnet refund, a Rust recipient scan and a local order comparison.
-
-## Review links
-
-[Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/last-seat) · [Verification](https://github.com/openai-lover/last-seat/blob/main/submission/requirements.md)
-
-OpenAI tools assisted with implementation and media.
+[Complete X copy](x.en.md) · [Technical notes](../README.md) · [Demo checks](../media/qc.json)

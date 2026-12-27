@@ -1,10 +1,22 @@
 # Last Seat · submission and evidence
 
+## Interactive walkthrough
+
+Replay the last seat, try one zatoshi short, then inspect both testnets.
+
+BSC testnet issued one ticket. A Zcash testnet wallet found one shielded Ironwood output matching the refund. Nine confirmations left it pending. Ten met the rule. One operator ran both wallets. The late payment was simulated and the wallet check does not settle the BSC obligation.
+
+[Project](https://www.hackquest.io/ko/projects/Last-Seat) · [Website](https://last-seat-kyuminkim.vercel.app/) · [English video](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X introduction](https://x.com/AlphaGgang/status/2137177079351476635) · [Submission records](../submission/links.json)
+
+## Earlier checks
+
+These records describe prior checks and controls. See the [current guide](../submission/judge.en.md) for this edition.
+
 ## Submission receipt · SUBMITTED
 
 The 27 December update changed the X field only. The same submission reopened with the new post, both track selections and the other three links intact. Award eligibility remains subject to review.
 
-2026-12-27 UTC · [Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2137124146601709885) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+2026-12-27 UTC · [Website](https://last-seat-kyuminkim.vercel.app/) · [Pitch](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · X introduction listed above · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 HackQuest confirmed [Last Seat](https://www.hackquest.io/ko/projects/Last-Seat) in the Shielded Labs × NoirWallet track of BNB Privacy Hackathon on 25 December 2026 at 15:53 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 

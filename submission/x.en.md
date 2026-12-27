@@ -1,6 +1,10 @@
-B got the last seat. Did A get a refund?
+# Last Seat · X
 
-Last Seat issued one ticket on BSC testnet. A Zcash testnet wallet matched one shielded refund at 10 confirmations. One operator ran both wallets and simulated the late payment.
+## [Introduction](https://x.com/AlphaGgang/status/2137177079351476635)
+
+Ben got the last seat. Did Ava get her refund?
+
+Last Seat pairs a BSC testnet ticket with a shielded Zcash testnet refund. The late payment was simulated. One operator ran both wallets.
 
 https://last-seat-kyuminkim.vercel.app/
 https://last-seat-kyuminkim.vercel.app/pitch.mp4
