@@ -1,411 +1,115 @@
 {
   "title": "Last Seat",
+  "sponsor": "ZEC",
   "duration": 135,
-  "website": "https://last-seat-kyuminkim.vercel.app/",
-  "viewport": [
-    1440,
-    720
+  "fps": 30,
+  "url": "https://last-seat-kyuminkim.vercel.app/",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "heading": "Who gets the last seat?",
+      "evidence": "Simulated booking",
+      "caption": "Ava paid too late. Ben gets the last seat. How can Ava check her refund?"
+    },
+    {
+      "start": 9,
+      "end": 18,
+      "heading": "One seat, two questions",
+      "evidence": "Simulated booking",
+      "caption": "Ben gets the ticket. The shop checks Ava’s private address for the refund."
+    },
+    {
+      "start": 18,
+      "end": 27,
+      "heading": "Did it arrive?",
+      "evidence": "Simulated payment",
+      "caption": "The shop says it sent the money. Ava still needs to check her own wallet."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "heading": "The shop restarts",
+      "evidence": "Simulated payment",
+      "caption": "A second notice reaches the shop after a restart. It finds the existing refund."
+    },
+    {
+      "start": 36,
+      "end": 45,
+      "heading": "One matching payment",
+      "evidence": "Simulated booking",
+      "caption": "Ava’s wallet finds the right order and amount. Ben keeps the ticket."
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "heading": "One unit short",
+      "evidence": "Fault injection",
+      "caption": "Subtract one zatoshi, the smallest unit of Zcash. The refund now falls short."
+    },
+    {
+      "start": 54,
+      "end": 63,
+      "heading": "The exact amount",
+      "evidence": "Simulated refund",
+      "caption": "Restore the full amount and the wallet matches one payment to Ava’s order."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "heading": "Inside the wallet",
+      "evidence": "Local Noir simulation",
+      "caption": "In this Noir Wallet simulation, a local provider supplies the refund details."
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "heading": "Change the amount",
+      "evidence": "Local Noir simulation",
+      "caption": "The order still matches. A tiny difference in the amount stops the confirmation."
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "heading": "Restore the amount",
+      "evidence": "Local Noir simulation",
+      "caption": "The full amount passes again. This check sends nothing over the network."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "heading": "Two public testnets",
+      "evidence": "Saved testnet records",
+      "caption": "The ticket was issued on BSC testnet. A shielded refund moved on Zcash testnet."
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "heading": "Remove the ticket event",
+      "evidence": "Copied event log",
+      "caption": "Remove the ticket event from a copy. The wallet alone cannot prove issuance."
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "heading": "One ticket returns",
+      "evidence": "Saved testnet records",
+      "caption": "Restore the event. The ticket contract confirms one seat after two reservations."
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "heading": "What the wallet checked",
+      "evidence": "Saved Zcash test",
+      "caption": "One operator ran both wallets. The order matched at ten confirmations."
+    },
+    {
+      "start": 126,
+      "end": 135,
+      "heading": "Follow seat F12",
+      "evidence": "Interactive demo",
+      "caption": "Choose Check both testnets to compare the ticket record with the saved wallet check."
+    }
   ],
-  "thumb": 41,
-  "checks": [
-    2,
-    3,
-    10,
-    15,
-    20,
-    25,
-    29,
-    33,
-    38,
-    41,
-    47,
-    53,
-    57,
-    67,
-    72,
-    80,
-    85,
-    90,
-    92,
-    96,
-    98,
-    104,
-    107,
-    111,
-    118,
-    122,
-    127,
-    132,
-    134
-  ],
-  "captions": [
-    [
-      0.16,
-      3.76,
-      "You paid too late, and someone else got the last seat."
-    ],
-    [
-      4.16,
-      7.76,
-      "How can you tell if your refund actually arrived?"
-    ],
-    [
-      8.16,
-      12.76,
-      "In this rehearsal, buyer B gets the only ticket."
-    ],
-    [
-      13.16,
-      17.76,
-      "Let’s check what happened on two public test networks."
-    ],
-    [
-      18.16,
-      22.76,
-      "The late payment and the merchant’s scan were simulated."
-    ],
-    [
-      23.16,
-      26.76,
-      "The shielded refund on the Zcash test network was real."
-    ],
-    [
-      27.16,
-      31.76,
-      "Back in the simulation, the merchant restarts during the refund."
-    ],
-    [
-      32.16,
-      36.76,
-      "A second notice finds the same record, so nothing goes out twice."
-    ],
-    [
-      37.16,
-      40.76,
-      "Now look at the receiving wallet’s test results."
-    ],
-    [
-      41.16,
-      44.76,
-      "One private output matched the order and the exact amount."
-    ],
-    [
-      45.16,
-      50.76,
-      "The order has a public commitment on BNB Smart Chain."
-    ],
-    [
-      51.16,
-      56.76,
-      "The sending wallet put the same commitment in an encrypted memo."
-    ],
-    [
-      57.16,
-      63.76,
-      "The buyer’s wallet checked it without showing the ticket site the note."
-    ],
-    [
-      64.16,
-      69.76,
-      "The seat contract issued one ticket after 128 seconds."
-    ],
-    [
-      70.16,
-      75.76,
-      "Remove that event from a copy, and the ticket check fails."
-    ],
-    [
-      76.16,
-      82.76,
-      "Restore it, and the two reservations lead to just one ticket again."
-    ],
-    [
-      83.16,
-      88.76,
-      "But a ticket contract can’t tell whether a private refund arrived."
-    ],
-    [
-      89.16,
-      94.76,
-      "Replaying nine confirmations left the wallet check pending."
-    ],
-    [
-      95.16,
-      101.76,
-      "At ten, the wallet matched the memo, the recipient and the amount."
-    ],
-    [
-      102.16,
-      107.76,
-      "This separate Noir Wallet simulation uses a local provider."
-    ],
-    [
-      108.16,
-      113.76,
-      "Subtract one zatoshi, and the simulated refund falls short."
-    ],
-    [
-      114.16,
-      119.76,
-      "Restoring the full amount passes the check without sending funds."
-    ],
-    [
-      120.16,
-      124.76,
-      "One operator controlled both wallets in the test transfer."
-    ],
-    [
-      125.16,
-      128.76,
-      "The public report alone can’t prove repayment."
-    ],
-    [
-      129.16,
-      134.76,
-      "Choose Check both testnets and try removing the issue event."
-    ]
-  ],
-  "actions": [
-    [
-      0,
-      "hover",
-      "[data-next]"
-    ],
-    [
-      0.27,
-      "click",
-      "[data-next]"
-    ],
-    [
-      3.2,
-      "click",
-      "[data-next]"
-    ],
-    [
-      5.9,
-      "click",
-      "[data-next]"
-    ],
-    [
-      8.1,
-      "click",
-      "[data-next]"
-    ],
-    [
-      12.5,
-      "hover",
-      "[data-testnets]"
-    ],
-    [
-      13,
-      "click",
-      "[data-testnets]",
-      "measured"
-    ],
-    [
-      14.1,
-      "focus",
-      "both"
-    ],
-    [
-      18,
-      "focus",
-      "scenario"
-    ],
-    [
-      23,
-      "focus",
-      "transfer"
-    ],
-    [
-      26.5,
-      "click",
-      "[data-close]"
-    ],
-    [
-      26.6,
-      "click",
-      "[data-next]"
-    ],
-    [
-      26.8,
-      "click",
-      "[data-next]"
-    ],
-    [
-      27,
-      "click",
-      "[data-next]"
-    ],
-    [
-      32,
-      "click",
-      "[data-next]"
-    ],
-    [
-      36.4,
-      "click",
-      "[data-next]"
-    ],
-    [
-      36.6,
-      "hover",
-      "[data-testnets]"
-    ],
-    [
-      37,
-      "click",
-      "[data-testnets]",
-      "measured"
-    ],
-    [
-      38.6,
-      "focus",
-      "buyer"
-    ],
-    [
-      41,
-      "focus",
-      "output"
-    ],
-    [
-      45,
-      "focus",
-      "commitment"
-    ],
-    [
-      51,
-      "focus",
-      "memo"
-    ],
-    [
-      57,
-      "focus",
-      "private"
-    ],
-    [
-      64,
-      "focus",
-      "issue"
-    ],
-    [
-      69.4,
-      "hover",
-      "[data-remove-issue]"
-    ],
-    [
-      70,
-      "click",
-      "[data-remove-issue]",
-      "rejected",
-      "reject"
-    ],
-    [
-      75.5,
-      "hover",
-      "[data-remove-issue]"
-    ],
-    [
-      76,
-      "click",
-      "[data-remove-issue]",
-      "measured",
-      "restore"
-    ],
-    [
-      83,
-      "focus",
-      "obligation"
-    ],
-    [
-      89,
-      "focus",
-      "nine"
-    ],
-    [
-      95,
-      "focus",
-      "ten"
-    ],
-    [
-      101.3,
-      "click",
-      "[data-close]"
-    ],
-    [
-      101.6,
-      "hover",
-      "[data-verify-now]"
-    ],
-    [
-      102,
-      "click",
-      "[data-verify-now]",
-      "Exact amount matched"
-    ],
-    [
-      107.45,
-      "hover",
-      "[data-fault]"
-    ],
-    [
-      108,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      108.6,
-      "click",
-      "[data-verify-now]",
-      "One zatoshi short"
-    ],
-    [
-      113.5,
-      "hover",
-      "[data-fault]"
-    ],
-    [
-      114,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      114.6,
-      "click",
-      "[data-verify-now]",
-      "Exact amount matched"
-    ],
-    [
-      119.3,
-      "hover",
-      "[data-testnets]"
-    ],
-    [
-      120,
-      "click",
-      "[data-testnets]",
-      "measured",
-      "operator"
-    ],
-    [
-      125,
-      "focus",
-      "limit"
-    ],
-    [
-      128.6,
-      "click",
-      "[data-close]"
-    ],
-    [
-      128.8,
-      "click",
-      "[data-restart]"
-    ],
-    [
-      129,
-      "hover",
-      "[data-testnets]"
-    ]
-  ]
+  "action": "Replay last seat"
 }

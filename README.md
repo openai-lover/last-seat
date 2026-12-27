@@ -1,11 +1,20 @@
 # Last Seat
 
+Ava paid too late for the last seat. Can her wallet confirm a private Zcash refund while Ben keeps the only BNB ticket?
+
+[Try the app](https://last-seat-kyuminkim.vercel.app/) · [Watch the English demo](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/captions.en.srt) · [Check the files](deployments/walkthrough.json)
+
 ## Interactive edition
 
-Follow seat F12 from the expired hold to the refund check. Check both testnets distinguishes issuance from a redacted recipient wallet observation. The seats and payment story are simulated.
+Replay the last seat, try one zatoshi short, then inspect both testnets.
 
-[Open the updated app](https://last-seat-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+BSC testnet issued one ticket. A Zcash testnet wallet found one shielded Ironwood output matching the refund. Nine confirmations left it pending. Ten met the rule. One operator ran both wallets. The late payment was simulated and the wallet check does not settle the BSC obligation.
 
+[Film and reproduction](media/README.md) · [Browser capture](media/capture.json) · [Media checks](media/qc.json) · [Submission links](submission/links.json)
+
+## Technical record
+
+The notes below preserve earlier experiments and their limitations. Some controls had different names in those builds. Use the interactive edition above for the current walkthrough.
 
 [Try the demo](https://last-seat-kyuminkim.vercel.app/) · [Watch the English walkthrough](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/script.en.md) · [Judge guide](submission/judge.en.md)
 
@@ -97,7 +106,7 @@ Built by KYUMIN KIM with OpenAI Codex assistance. Original code, system fonts an
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The [walkthrough manifest](deployments/walkthrough.json) lists the updated release files. The signed-out checks in the prior release record cover the preceding playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the current web release, check out this revision, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The [walkthrough manifest](deployments/walkthrough.json) identifies the build and English video. The separate release record describes earlier tests.
 
 ### Replay the threshold with public compact blocks
 

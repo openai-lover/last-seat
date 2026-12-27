@@ -1,40 +1,14 @@
-# Last Seat · English walkthrough
+# Last Seat · English product demo
 
-[Play the video](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Transcript](script.en.md) · [English subtitles](captions.en.srt) · [Capture log](capture.json) · [Technical checks](qc.json)
+[Watch the 02:15 film](https://last-seat-kyuminkim.vercel.app/pitch.mp4) · [Open the app](https://last-seat-kyuminkim.vercel.app/) · [Transcript](script.en.md) · [Subtitles](captions.en.srt)
 
-The film opens with a simulated booking. **Check both testnets** opens the recorded results in the deployed app. The ticket belongs to the second reservation. The buyer-side shielded output matches after ten confirmations. The two test accounts belong to the operator. The late payment and the merchant’s scan clearance were simulated.
+Real testnet issuance and shielded testnet refund. Simulated late payment. One operator controlled both test wallets.
 
-| Time | What to check |
-| --- | --- |
-| 00:13 | Compare the public issuance with the separate Zcash testnet observation. |
-| 00:37 | The receiving wallet found one Ironwood output. Only the redacted result is shown. |
-| 01:10 | Remove the issuance event from a copy, then restore it. The original transaction stays intact. |
-| 01:29 | The nine-block prefix stays pending. The ten-block scan matches. |
-| 01:42 | A separate Noir Wallet SDK exercise uses a local provider. A synthetic refund one zatoshi short fails. |
-| 02:09 | Open the app and choose **Check both testnets**. |
+The first 45 seconds show one continuous browser recording. The remaining scenes follow the checks and controls on the live site. The status label describes the source of each result. The last scene gives the site address and starting action. All spoken narration is synthetic English from OpenAI Sound. No background music is used.
 
-The Zcash testnet transfer used a private wallet scan outside the browser. Noir did not send that payment. The BSC contract has no authority to settle refunds. [Public ticket receipts](../evidence/seat-public.json), [wallet experiment](../evidence/zcash-trial/evidence.json) and [redacted comparison](../evidence/refund-binding.json) document these boundaries. The public summary cannot independently prove private delivery.
+The recording log is in [capture.json](capture.json). See [timeline.json](timeline.json) for the chapter boundaries and [qc.json](qc.json) for the export checks. The original raw capture and private speech files stay with the editor. For a new cut, supply the matching capture, script and narration inputs to the [render script](editor/r24/render.py) and run `python3 media/editor/r24/render.py 5` with FILM_WORK, FFMPEG, FFPROBE and FONTDIR set for the editing environment. Earlier editing sources document earlier editions.
 
-## Capture and timing
 
-An isolated Chrome profile opened the deployed HTTPS site. The recorder used visible buttons, including the manual steps in the booking replay. The clip combines full application views with unaltered dialog captures and editorial labels. Timings in the video include reading holds. The 128 seconds between BSC records and the confirmation count come from recorded evidence. The click durations in the capture log measure browser responses to the saved data.
+## Source editions
 
-The English narration is synthetic speech from OpenAI Sound. Captions are burned in and provided separately. No music, wallet credentials, private receipts or source voice files are included.
-
-## Reproduction
-
-Use Node 25, Chrome, FFmpeg with libass and libx264, and ffprobe. From this repository, run the following commands to check an existing video. The MP4 is distributed through the public app and may be absent in a source checkout. Place a copy in media/pitch.mp4 before checking it.
-
-```sh
-cd media/editor
-npm ci
-node qc.mjs ../timeline.json
-```
-
-The editor includes optional Apple silicon binaries. Other platforms can set FFMPEG and FFPROBE to absolute paths. Run the next command in a disposable checkout with the matching evidence files. It replaces media outputs. An optional final argument selects an authorized narration WAV. Omit it to create a silent captioned take.
-
-```sh
-node render.mjs ../timeline.json https://last-seat-kyuminkim.vercel.app/
-```
-
-The renderer validates the panel text and the removed-event control before encoding. It keeps a temporary capture directory for review. Set TAKE_DIR to a new local directory to choose its location. Only use USE_TAKE=1 to reassemble a capture from that same directory. Browser and deployed application revisions can change the result.
+The current edit uses [render.py](editor/r24/render.py). The JavaScript tools directly under `editor/` belong to the earlier recording. For those tools and the matching timeline, use the [previous revision](https://github.com/openai-lover/last-seat/tree/c211b9ef50af65fee0ae687437eccecb8d044025/media). The earlier screen captures in `editor/previous/review/` are archival only.

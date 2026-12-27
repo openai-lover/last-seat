@@ -1,53 +1,63 @@
 # Last Seat
 
-00:00:00  You paid too late, and someone else got the last seat.
+**00:00 · Who gets the last seat?**  
+Ava paid too late. Ben gets the last seat. How can Ava check her refund?  
+_Simulated booking_
 
-00:00:04  How can you tell if your refund actually arrived?
+**00:09 · One seat, two questions**  
+Ben gets the ticket. The shop checks Ava’s private address for the refund.  
+_Simulated booking_
 
-00:00:08  In this rehearsal, buyer B gets the only ticket.
+**00:18 · Did it arrive?**  
+The shop says it sent the money. Ava still needs to check her own wallet.  
+_Simulated payment_
 
-00:00:13  Let’s check what happened on two public test networks.
+**00:27 · The shop restarts**  
+A second notice reaches the shop after a restart. It finds the existing refund.  
+_Simulated payment_
 
-00:00:18  The late payment and the merchant’s scan were simulated.
+**00:36 · One matching payment**  
+Ava’s wallet finds the right order and amount. Ben keeps the ticket.  
+_Simulated booking_
 
-00:00:23  The shielded refund on the Zcash test network was real.
+**00:45 · One unit short**  
+Subtract one zatoshi, the smallest unit of Zcash. The refund now falls short.  
+_Fault injection_
 
-00:00:27  Back in the simulation, the merchant restarts during the refund.
+**00:54 · The exact amount**  
+Restore the full amount and the wallet matches one payment to Ava’s order.  
+_Simulated refund_
 
-00:00:32  A second notice finds the same record, so nothing goes out twice.
+**01:03 · Inside the wallet**  
+In this Noir Wallet simulation, a local provider supplies the refund details.  
+_Local Noir simulation_
 
-00:00:37  Now look at the receiving wallet’s test results.
+**01:12 · Change the amount**  
+The order still matches. A tiny difference in the amount stops the confirmation.  
+_Local Noir simulation_
 
-00:00:41  One private output matched the order and the exact amount.
+**01:21 · Restore the amount**  
+The full amount passes again. This check sends nothing over the network.  
+_Local Noir simulation_
 
-00:00:45  The order has a public commitment on BNB Smart Chain.
+**01:30 · Two public testnets**  
+The ticket was issued on BSC testnet. A shielded refund moved on Zcash testnet.  
+_Saved testnet records_
 
-00:00:51  The sending wallet put the same commitment in an encrypted memo.
+**01:39 · Remove the ticket event**  
+Remove the ticket event from a copy. The wallet alone cannot prove issuance.  
+_Copied event log_
 
-00:00:57  The buyer’s wallet checked it without showing the ticket site the note.
+**01:48 · One ticket returns**  
+Restore the event. The ticket contract confirms one seat after two reservations.  
+_Saved testnet records_
 
-00:01:04  The seat contract issued one ticket after 128 seconds.
+**01:57 · What the wallet checked**  
+One operator ran both wallets. The order matched at ten confirmations.  
+_Saved Zcash test_
 
-00:01:10  Remove that event from a copy, and the ticket check fails.
+**02:06 · Follow seat F12**  
+Choose Check both testnets to compare the ticket record with the saved wallet check.  
+_Interactive demo_
 
-00:01:16  Restore it, and the two reservations lead to just one ticket again.
-
-00:01:23  But a ticket contract can’t tell whether a private refund arrived.
-
-00:01:29  Replaying nine confirmations left the wallet check pending.
-
-00:01:35  At ten, the wallet matched the memo, the recipient and the amount.
-
-00:01:42  This separate Noir Wallet simulation uses a local provider.
-
-00:01:48  Subtract one zatoshi, and the simulated refund falls short.
-
-00:01:54  Restoring the full amount passes the check without sending funds.
-
-00:02:00  One operator controlled both wallets in the test transfer.
-
-00:02:05  The public report alone can’t prove repayment.
-
-00:02:09  Choose Check both testnets and try removing the issue event.
-
-[Check both testnets](https://last-seat-kyuminkim.vercel.app/)
+[Try the app](https://last-seat-kyuminkim.vercel.app/)

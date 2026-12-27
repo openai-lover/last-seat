@@ -1,13 +1,13 @@
 {
-  "previousRevision": "4f2faa8723f0a01a4912c32e2d200f9290a57c38",
-  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "c211b9ef50af65fee0ae687437eccecb8d044025",
+  "scope": "English walkthrough of the interactive public build. The UI and verification routines are unchanged. Filming does not imply a new settlement, wallet interaction or user study.",
   "tests": 36,
   "version": "2026-12-27",
   "sourceFiles": {
     "deployments/web.tar.gz": "350a47b487763eac505ee9d64d14088b17e10ee6b5f1dd08acefa4c3c48e74c8",
-    "media/pitch.mp4": "c8d5a38cfd71dab72403d46c2ed0ec0c535cb1d1e4d1fec7d80f7b574a132417",
-    "media/captions.en.srt": "6165f6023b5f4f07a6d0dee8c4420c77081836a82682cbf32b37423a6002ad1b",
-    "media/thumbnail.png": "dcfdd28ca2e7b2c31e99f9853105b2ddc8dee5bb12bfcb58e8f4f08acee6abab"
+    "media/pitch.mp4": "17bcceed4755bad66a05b659cad1057b43e35cd34f8bbe71354c696ebc2ff33e",
+    "media/captions.en.srt": "7f2cf28d80b36cf46ad69edf0599fb184f7a002a5030ec499000daa97d832c20",
+    "media/thumbnail.png": "293650892cb9d04435480b6b071114c4d6cabc61d28c349bcbf46fa585e26b63"
   },
   "assets": {
     "assets/index-B1INNx_z.css": "55e87753eb546c240ee1421c9c4ca1c0e59169612ff772987e81a0a948e24aa7",
@@ -20,70 +20,10 @@
   },
   "duration": 135,
   "verification": {
-    "at": 13,
-    "target": "[data-testnets]",
-    "measuredClickMs": 119,
-    "text": "Saved records checked · One issue event",
-    "expected": "measured",
-    "scope": "Real-clock browser click to saved panel. Screen time is editorial. No network settlement latency measured.",
-    "observations": [
-      {
-        "at": 13,
-        "target": "[data-testnets]",
-        "measuredClickMs": 119,
-        "text": "Saved records checked · One issue event",
-        "expected": "measured"
-      },
-      {
-        "at": 37,
-        "target": "[data-testnets]",
-        "measuredClickMs": 113,
-        "text": "Saved records checked · One issue event",
-        "expected": "measured"
-      },
-      {
-        "at": 70,
-        "target": "[data-remove-issue]",
-        "measuredClickMs": 68,
-        "text": "Test copy rejected · No issue event",
-        "expected": "rejected"
-      },
-      {
-        "at": 76,
-        "target": "[data-remove-issue]",
-        "measuredClickMs": 60,
-        "text": "Saved records checked · One issue event",
-        "expected": "measured"
-      },
-      {
-        "at": 102,
-        "target": "[data-verify-now]",
-        "measuredClickMs": 265,
-        "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
-        "expected": "Exact amount matched"
-      },
-      {
-        "at": 108.6,
-        "target": "[data-verify-now]",
-        "measuredClickMs": 158,
-        "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · One zatoshi short · Rejected",
-        "expected": "One zatoshi short"
-      },
-      {
-        "at": 114.6,
-        "target": "[data-verify-now]",
-        "measuredClickMs": 123,
-        "text": "2 sources agree on 10 blocks · Broken link rejected · 9/10 pending · Exact amount matched",
-        "expected": "Exact amount matched"
-      },
-      {
-        "at": 120,
-        "target": "[data-testnets]",
-        "measuredClickMs": 130,
-        "text": "Saved records checked · One issue event",
-        "expected": "measured"
-      }
-    ]
+    "capture": "media/capture.json",
+    "quality": "media/qc.json",
+    "timeline": "media/timeline.json",
+    "scope": "Screen recordings combine example inputs with the checks identified in each chapter. Playback time is not network latency."
   },
   "interfaceChecks": {
     "environment": "Local production build in Chrome. Public read-only data where applicable.",
